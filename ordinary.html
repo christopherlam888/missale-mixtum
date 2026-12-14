@@ -89,11 +89,13 @@
   document.getElementById("pairEs").addEventListener("click", function () { window.mm.setPair("es"); });
 
   function splitBlocks(text) {
+    /* Strip a leading CAPS section title (e.g. "RITUS INITIALES") if present. */
+    var t = text.replace(/^[A-ZÀ-ÝÆŒ][A-ZÀ-ÝÆŒ\s\d]*\n+/, "");
     /* numbered items "N." at line start; returns [{num, text}] */
-    var m = text.trim().match(/^(\d{1,2})\.\s*\n?/);
-    if (!m) return [{ num: null, text: text }];
+    var m = t.trim().match(/^(\d{1,2})\.\s*\n?/);
+    if (!m) return [{ num: null, text: t }];
     var first = m[1];
-    var rest = text.trim().slice(m[0].length);
+    var rest = t.trim().slice(m[0].length);
     var parts = rest.split(/\n(\d{1,2})\.\n/);
     var blocks = [{ num: first, text: parts[0] }];
     for (var i = 1; i < parts.length - 1; i += 2) {
@@ -104,11 +106,11 @@
 
   function renderSide(langKey, secText, secName) {
     var blocks = splitBlocks(secText);
-    var html = '<div class="reader-side"><div class="side-head">' + window.mm.esc(secName) + "</div>";
+    var html = '<div class="reader-side">';
     blocks.forEach(function (b) {
       html += '<div class="block">';
       if (b.num) html += '<span class="num">' + b.num + "</span>";
-      html += '<div class="lines">' + window.mm.renderOrdinaryBlock(b.text) + "</div></div>";
+      html += '<div class="lines">' + window.mm.renderOrdinaryBlock(b.text, langKey) + "</div></div>";
     });
     return html + "</div>";
   }
@@ -121,8 +123,10 @@
     var latName = meta.names.latin;
     var sideName2 = pair === "en" ? meta.names.english : meta.names.spanish;
     reader.innerHTML =
-      renderSide("latin", ORD.latin[latKey], latName) +
-      renderSide(sideLang, ORD[sideLang][latKey], sideName2);
+      '<div class="pair-head"><span>' + window.mm.esc(latName) + "</span>" +
+      '<span class="pair-head-side">' + window.mm.esc(sideName2) + "</span></div>" +
+      renderSide("latin", ORD.latin[latKey]) +
+      renderSide(sideLang, ORD[sideLang][latKey]);
     reader.scrollIntoView({ behavior: "smooth", block: "start" });
   }
 

@@ -372,6 +372,35 @@ a.card-link:hover h3 { color: var(--gold); }
   background: var(--card);
 }
 
+/* shared header bar above the pair of columns */
+.pair-head {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  padding: 0.75rem 1.35rem;
+  border-bottom: 1px solid var(--line);
+  background: color-mix(in srgb, var(--card) 92%, var(--bg-soft));
+}
+
+.pair-head span {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.12rem;
+  font-weight: 600;
+  color: var(--granate);
+  letter-spacing: 0.03em;
+}
+
+.pair-head .pair-head-side {
+  font-size: 0.98rem;
+  color: var(--gold);
+}
+
+@media (max-width: 760px) {
+  .pair-head { flex-direction: column; gap: 0.15rem; }
+}
+
 .reader-side { padding: 1.3rem 1.35rem 1.6rem; }
 
 .reader-side + .reader-side { border-left: 1px solid var(--line); background: color-mix(in srgb, var(--card) 96%, var(--bg-soft)); }
@@ -423,10 +452,18 @@ a.card-link:hover h3 { color: var(--gold); }
 
 .rubric {
   color: var(--text-soft);
+  font-style: italic;
   font-size: 0.88rem;
   border-left: 2px solid var(--line);
   padding-left: 0.75rem;
   margin: 0.35rem 0 0.6rem;
+}
+
+/* fraction mysteries: one numbered mystery per line, no run-on */
+.mystery {
+  margin: 0 0 0.1rem;
+  color: var(--granate);
+  font-size: 0.95rem;
 }
 
 .versic { font-style: italic; }
