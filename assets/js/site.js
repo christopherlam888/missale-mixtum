@@ -341,7 +341,12 @@
   window.mm.renderOrdinaryBlock = function (text, lang) {
     var paras = splitParagraphs(text);
     var out = [];
-    paras.forEach(function (para) {
+    /* a response (R/.) or verse (V/.) whose sentence is not finished at the
+       paragraph's end continues on the next paragraph, which inherits the
+       same colouring until the sentence ends */
+    var chain = null;
+    for (var i = 0; i < paras.length; i++) {
+      var para = paras[i];
       var rubric = para.indexOf("[R] ") === 0;
       if (rubric) para = para.slice(4);
 
@@ -349,24 +354,34 @@
          several wrapped lines in the source stays one flowing line */
       if (/^\d\.\s+\S/.test(para) && para.split(/\s+/).length <= 4) {
         out.push('<p class="mystery">' + esc(para.replace(/\s+/g, " ")) + "</p>");
-        return;
+        chain = null;
+        continue;
       }
       var isTitle = para.length > 2 && para === para.toUpperCase() &&
         /[A-ZÀ-ÝÆŒ]/.test(para) && !/\.$|\.\.\./.test(para) && !rubric;
       if (isTitle) {
         out.push('<p class="ordtitle">' + esc(para) + "</p>");
-        return;
+        chain = null;
+        continue;
       }
-      if (/^R\/?\.\s*./.test(para) || /^R\//.test(para)) {
-        out.push('<p class="resp">' + esc(para) + "</p>");
-        return;
+      var cls = null;
+      if (/^R\/?\.\s*./.test(para) || /^R\//.test(para)) cls = "resp";
+      else if (/^V\/?\.\s/.test(para)) cls = "versic";
+      else if (chain && !rubric) cls = chain;
+
+      if (cls === "resp" || cls === "versic") {
+        out.push('<p class="' + cls + '">' + esc(para) + "</p>");
+        chain = /[.!?…]$/.test(para) ? null : cls;
+        continue;
       }
-      if (/^V\/?\.\s/.test(para)) {
-        out.push('<p class="versic">' + esc(para) + "</p>");
-        return;
+      if (rubric) {
+        /* an instruction interrupts any open response chain */
+        out.push('<p class="rubric">' + esc(para) + "</p>");
+        chain = null;
+        continue;
       }
-      out.push('<p' + (rubric ? ' class="rubric"' : "") + ">" + esc(para) + "</p>");
-    });
+      out.push("<p>" + esc(para) + "</p>");
+    }
     return out.join("\n");
   };
 
