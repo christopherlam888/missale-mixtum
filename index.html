@@ -10,7 +10,6 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="./assets/css/site.css">
 <script>
-/* apply stored theme before paint to avoid a flash */
 (function () {
   try {
     var t = localStorage.getItem("mm-theme") || "auto";
@@ -25,40 +24,40 @@
 
 <section class="hero">
   <div class="hero-inner">
-    <p class="kicker">Ritus Hispano-Mozarabicus</p>
-    <h1>The Mozarabic Mass, in Latin with a translation beside it</h1>
-    <p class="lede">The Hispano-Mozarabic rite is the old liturgy of Spain: prayed in Toledo since the Visigothic councils, carried through the centuries under Arab rule, restored by Cardinal Cisneros in 1500, and revised on Vatican II's authority in 1991. This site gives you its Ordinary of the Mass and general calendar, set for side-by-side reading.</p>
+    <p class="kicker" id="heroKicker">Ritus Hispano-Mozarabicus</p>
+    <h1 id="heroTitle">The Mozarabic Mass, in Latin with a translation beside it</h1>
+    <p class="lede" id="heroLede"></p>
     <div class="hero-actions">
-      <a class="btn" href="./ordinary.html">Read the Ordinary</a>
-      <a class="btn ghost" href="./calendar.html">Browse the calendar</a>
+      <a class="btn" href="./ordinary.html" id="heroBtnOrdinary">Read the Ordinary</a>
+      <a class="btn ghost" href="./calendar.html" id="heroBtnCalendar">Browse the calendar</a>
     </div>
   </div>
 </section>
 
 <section>
-  <h2>What is here</h2>
-  <p>The site holds two books of the rite, both taken from the texts published at mercaba.org. The <a href="./ordinary.html">Ordinary</a> runs from the entrance chant to the dismissal, all forty-seven numbered items of the 1991 <em>Ordo Missae</em>, with the variable prayers marked where the Proper of the day supplies its own text. The <a href="./calendar.html">calendar</a> is the general calendar of the rite, 365 days with ranks. Latin sits on the left of every spread; the right column is English or Spanish, your choice, remembered between visits.</p>
+  <h2 id="whatTitle">What is here</h2>
+  <p id="whatP"></p>
 
   <div class="card-grid">
     <a class="card card-link" href="./ordinary.html">
-      <h3>Ordinary of the Mass</h3>
+      <h3 id="cardOrdinaryH"></h3>
       <p class="latin-tag">Ordo Missæ</p>
-      <p>All eight parts: initial rites through the conclusion, with rubrics and the people's responses.</p>
+      <p id="cardOrdinaryP"></p>
     </a>
     <a class="card card-link" href="./calendar.html">
-      <h3>General calendar</h3>
+      <h3 id="cardCalendarH"></h3>
       <p class="latin-tag">Calendarium generale</p>
-      <p>Each month, each day: solemnities, feasts and memorials of the saints of Spain.</p>
+      <p id="cardCalendarP"></p>
     </a>
     <a class="card card-link" href="./chant.html">
-      <h3>The chant</h3>
+      <h3 id="cardChantH"></h3>
       <p class="latin-tag">Cantus Mozarabe</p>
-      <p>What is known of the rite's neumed chant, its manuscripts and its standing puzzle.</p>
+      <p id="cardChantP"></p>
     </a>
     <a class="card card-link" href="./about.html">
-      <h3>About the rite</h3>
+      <h3 id="cardAboutH"></h3>
       <p class="latin-tag">De rito</p>
-      <p>Its history in brief: from the fourth century to the Capilla Mozárabe today.</p>
+      <p id="cardAboutP"></p>
     </a>
   </div>
 </section>
@@ -66,9 +65,9 @@
 <hr class="hairline">
 
 <section>
-  <h2>How to read the spread</h2>
-  <p>Two controls sit at the top right of every page. The sun-moon button cycles the theme: auto, dark, then light, and auto follows your system's setting. The second button flips the right-hand column between English and Spanish; the Latin never moves. Both preferences persist in your browser's local storage.</p>
-  <p>The typography follows the books themselves. Rubrics (the stage directions of the liturgy) sit in a smaller type with a rule at the left; sung titles like <span class="ordtitle" style="display:inline">Illatio</span> appear in small capitals with letterspacing; responses of the people (<span class="resp" style="display:inline">R/. Amen</span>) and verses (<span class="versic" style="display:inline">V/.</span>) carry their own marks. What you see is the 1991 typical text as published, lightly re-set for the screen.</p>
+  <h2 id="howTitle">How to read the spread</h2>
+  <p id="howP1"></p>
+  <p id="howP2"></p>
 </section>
 
 </div>
@@ -77,23 +76,56 @@
   <div class="wrap">
     <div class="footer-cols">
       <div>
-        <h4>Sources</h4>
-        <p>Latin and Spanish texts: <em>Misal Hispano-Mozárabe</em> (Hispaniae Diocesium / Conferencia Episcopal Española, 1991), as digitised at <a href="https://www.mercaba.org/LITURGIA/Mozarabe/cartel_rito_hispanomozarabe.htm">mercaba.org</a>. English translation prepared for this site.</p>
+        <h4 id="srcTitle">Sources</h4>
+        <p id="srcP"></p>
       </div>
       <div>
-        <h4>Nota bene</h4>
-        <p>This is a reading edition, not a liturgical book. For celebration, use the printed missal of the rite. English is a work of reference, not an official translation.</p>
+        <h4 id="notaTitle">Nota bene</h4>
+        <p id="notaP"></p>
       </div>
       <div>
-        <h4>Colophon</h4>
-        <p>Static site, no tracking, no cookies sent to any server. Set in Cormorant Garamond and EB Garamond. Works offline once loaded.</p>
+        <h4 id="coloTitle">Colophon</h4>
+        <p id="coloP"></p>
       </div>
     </div>
-    <p class="footer-note">Missale Mixtum · a companion to the Mozarabic rite · Advent 2026</p>
+    <p class="footer-note" id="footerNote">Missale Mixtum · a companion to the Mozarabic rite · Advent 2026</p>
   </div>
 </footer>
 
 <script src="./assets/js/site.js"></script>
-<script>window.mm.renderChrome();</script>
+<script>
+(function () {
+  "use strict";
+  var pair = window.mm.getPair();
+  var UI = window.mm.ui[pair] || window.mm.ui.en;
+  document.title = UI.home.docTitle;
+  document.getElementById("heroKicker").textContent = UI.home.kicker;
+  document.getElementById("heroTitle").textContent = UI.home.title;
+  document.getElementById("heroLede").textContent = UI.home.lede;
+  document.getElementById("heroBtnOrdinary").textContent = UI.home.btnOrdinary;
+  document.getElementById("heroBtnCalendar").textContent = UI.home.btnCalendar;
+  document.getElementById("whatTitle").textContent = UI.home.whatTitle;
+  document.getElementById("whatP").innerHTML = UI.home.whatP;
+  document.getElementById("cardOrdinaryH").textContent = UI.home.cardOrdinaryH;
+  document.getElementById("cardOrdinaryP").textContent = UI.home.cardOrdinaryP;
+  document.getElementById("cardCalendarH").textContent = UI.home.cardCalendarH;
+  document.getElementById("cardCalendarP").textContent = UI.home.cardCalendarP;
+  document.getElementById("cardChantH").textContent = UI.home.cardChantH;
+  document.getElementById("cardChantP").textContent = UI.home.cardChantP;
+  document.getElementById("cardAboutH").textContent = UI.home.cardAboutH;
+  document.getElementById("cardAboutP").textContent = UI.home.cardAboutP;
+  document.getElementById("howTitle").textContent = UI.home.howTitle;
+  document.getElementById("howP1").textContent = UI.home.howP1;
+  document.getElementById("howP2").innerHTML = UI.home.howP2;
+  document.getElementById("srcTitle").textContent = UI.home.srcTitle;
+  document.getElementById("srcP").innerHTML = UI.home.srcP;
+  document.getElementById("notaTitle").textContent = UI.home.notaTitle;
+  document.getElementById("notaP").textContent = UI.home.notaP;
+  document.getElementById("coloTitle").textContent = UI.home.coloTitle;
+  document.getElementById("coloP").textContent = UI.home.coloP;
+  document.getElementById("footerNote").textContent = UI.home.footerNote;
+  window.mm.renderChrome();
+})();
+</script>
 </body>
 </html>

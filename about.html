@@ -23,42 +23,61 @@
 <div class="wrap">
 
 <header class="page-head">
-  <h1>About the Rite</h1>
-  <p class="lede">Hispanic, Visigothic, Mozarabic — three names for one liturgy, each naming a period of its survival.</p>
+  <h1 id="pageTitle">About the Rite</h1>
+  <p class="lede" id="pageLede">Hispanic, Visigothic, Mozarabic — three names for one liturgy, each naming a period of its survival.</p>
   <hr class="rule">
 </header>
 
 <section>
-  <h2>From the Visigoths to the Capilla</h2>
-  <p>The rite took shape in Spain across the sixth century, elaborated under the Visigothic kingdom and given its frame by the third and fourth Councils of Toledo. St Isidore of Seville, in the first book of his <em>De Ecclesiasticis Officiis</em>, already comments on the series of variable prayers that is its mark. Each of its names belongs to a period of its history. It was called <em>hispanica</em> in the Roman centuries, <em>visigothica</em> under the Gothic kings, and <em>mozarabica</em> once the Christians living under Arab rule kept it in the parishes of Toledo. Gregory VII suppressed it in 1080 at the bidding of Alfonso VI and the Roman rite replaced it in the kingdom's new parishes; but the six Mozarabic parishes of the city kept their ancestral books, being their bond of identity, and the compromise of 1085 let them keep them.</p>
-  <p>Cisneros came next. In 1500 he printed the <em>Missale Mixtum</em>, a plenary missal drawn from the Toledan codices, and endowed the Capilla del Corpus Christi in the cathedral, where the old liturgy is sung to this day, so that it should not die with the parishes' families. His edition, made with the learning of its own day and necessarily mixed with Roman and medieval use, was reprinted by Lorenzana in 1804 and stood until the twentieth century.</p>
-  <p>The present books descend from Vatican II's decree <em>Sacrosanctum Concilium</em>, which ordered the particular rites restored to their fathers' norms. The Archbishop of Toledo, named the rite's responsible superior by the Holy See, proposed its revision; a commission of experts began work on 12 July 1982; and on 17 July 1988, the feast of Sts Justa and Rufina, the Congregation for Divine Worship approved <em>ad interim</em> the first fruits of that labour, namely the <em>Ordo Missae</em>, the <em>Proprium de Tempore</em> and the <em>Prenotandos</em>. The Spanish episcopal conference's missal of 1991 is the typical edition, whose text this site carries. The revision's own decree was signed on the Mozarabic feast of Sts Justa and Rufina, the two pottery-sellers of Seville under whose invocation Toledo's Mozarabic parish stands.</p>
+  <h2 id="s1Title">From the Visigoths to the Capilla</h2>
+  <p id="s1P1"></p>
+  <p id="s1P2"></p>
+  <p id="s1P3"></p>
 </section>
 
 <hr class="hairline">
 
 <section>
-  <h2>What "Mixtum" names</h2>
-  <p>Cisneros' title, <em>Missale Mixtum</em>, names his own editorial act. The Toledan books he edited had themselves absorbed Roman and medieval material across four centuries, and his edition accepted that inheritance rather than dig below it. The 1991 revision did dig, restoring where the oldest codices (above all the great Toledo manuscripts of the eleventh century, and Férotin's printed <em>Liber Mozarabicus</em>) preserved the older state. This site's texts are that revision's, and so the cleaner line.</p>
-  <p>The site takes its name from Cisneros' title as a keepsake and a caution. The Ordinary here is the rite's own Ordinary, not a mixture; but every student of this liturgy works at one remove from the chantless page, and the title says so.</p>
+  <h2 id="s2Title">What "Mixtum" names</h2>
+  <p id="s2P1"></p>
+  <p id="s2P2"></p>
 </section>
 
 <hr class="hairline">
 
 <section>
-  <h2>About this site</h2>
-  <p>Missale Mixtum is a reading edition of two parts of the rite, the <em>Ordo Missae</em> and the general calendar. The Latin and Spanish texts are those published at mercaba.org from the 1991 typical edition, which this site presents with light re-spacing for the screen. The English translation of the Ordinary and the English renderings of the calendar's Latin entries are original to this site. They aim to serve readers of the Latin, not to replace the liturgical books; for celebration the printed missal governs. Nothing is sent from your browser; preferences (theme and language) live in local storage only.</p>
+  <h2 id="s3Title">About this site</h2>
+  <p id="s3P1"></p>
 </section>
 
 </div>
 
 <footer class="site-footer">
   <div class="wrap">
-    <p>Historical account follows the <em>Prenotandos</em> and the presentation to the 1991 missal as carried at mercaba.org. English text of this site is its own.</p>
+    <p id="footerText"></p>
   </div>
 </footer>
 
 <script src="./assets/js/site.js"></script>
-<script>window.mm.renderChrome();</script>
+<script>
+(function () {
+  "use strict";
+  var UI = window.mm.ui[window.mm.getPair() === "es" ? "es" : "en"].about;
+  document.title = UI.docTitle;
+  document.getElementById("pageTitle").textContent = UI.title;
+  document.getElementById("pageLede").textContent = UI.lede;
+  document.getElementById("s1Title").textContent = UI.s1Title;
+  document.getElementById("s1P1").innerHTML = UI.s1P1;
+  document.getElementById("s1P2").innerHTML = UI.s1P2;
+  document.getElementById("s1P3").innerHTML = UI.s1P3;
+  document.getElementById("s2Title").textContent = UI.s2Title;
+  document.getElementById("s2P1").innerHTML = UI.s2P1;
+  document.getElementById("s2P2").innerHTML = UI.s2P2;
+  document.getElementById("s3Title").textContent = UI.s3Title;
+  document.getElementById("s3P1").innerHTML = UI.s3P1;
+  document.getElementById("footerText").innerHTML = UI.footer;
+  window.mm.renderChrome();
+})();
+</script>
 </body>
 </html>

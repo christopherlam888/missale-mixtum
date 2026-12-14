@@ -419,9 +419,38 @@ a.card-link:hover h3 { color: var(--gold); }
   margin-bottom: 0.9rem;
 }
 
-.block { margin: 0 0 1.5rem; }
+/* --- aligned pair rows: one grid row per numbered item, so the item
+   number sits at the same height in both columns --- */
 
-.block .num {
+.pair-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-bottom: 1px solid color-mix(in srgb, var(--line) 60%, transparent);
+}
+
+.pair-row:last-child { border-bottom: 0; }
+
+.pair-cell {
+  padding: 1.1rem 1.35rem 1.2rem;
+  min-width: 0;
+  align-self: start;
+}
+
+.pair-cell + .pair-cell {
+  border-left: 1px solid var(--line);
+  background: color-mix(in srgb, var(--card) 96%, var(--bg-soft));
+}
+
+@media (max-width: 760px) {
+  .pair-row { grid-template-columns: 1fr; }
+  .pair-cell + .pair-cell {
+    border-left: 0;
+    border-top: 1px solid var(--line);
+    padding-top: 0.9rem;
+  }
+}
+
+.pair-cell .num {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -436,7 +465,7 @@ a.card-link:hover h3 { color: var(--gold); }
   margin-bottom: 0.45rem;
 }
 
-.block .lines p {
+.pair-cell .lines p {
   margin: 0 0 0.18rem;
   max-width: none;
 }

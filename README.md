@@ -1,6 +1,6 @@
 # Missale Mixtum
 
-A static reading edition of the Hispano-Mozarabic (Visigothic) rite: the Ordinary of the Mass and the general calendar, Latin on the left, English or Spanish on the right.
+A static reading edition of the Hispano-Mozarabic (Visigothic) rite: the Ordinary of the Mass and the general calendar, Latin on the left, English or Spanish on the right. The whole interface (nav, titles, notes, buttons, footers) switches to Spanish when Spanish is selected, and each item's number sits at the same height in both columns (one grid row per item).
 
 Texts are from the 1991 typical edition of the *Misal Hispano-Mozárabe* as digitised by mercaba.org. The English translation of the Ordinary and of the calendar's Latin entries is original to this site.
 
@@ -42,12 +42,21 @@ python3 scripts/parse_ordinary.py     # mercaba HTML -> ordinary.json
 python3 scripts/parse_calendar.py      # mercaba HTML -> calendar.json
 python3 scripts/build_english_ordinary.py  # adds the English translation
 python3 scripts/build_english_calendar.py  # adds English calendar entries
+python3 scripts/mark_rubrics.py         # hand-classified rubric markers -> data.js
 python3 scripts/build_data_js.py       # bundles everything into assets/js/data.js
 ```
+
+### Rubric classification
+
+Rubrics (grey instructions) vs spoken/sung text is **manually classified**: every
+paragraph of all 47 items in the three languages was read by hand and recorded in
+`scripts/mark_rubrics.py` (`RUBRICS` table). The script prefixes `[R]` to each
+classified rubric paragraph directly in `assets/js/data.js`; the renderer
+(`assets/js/site.js`) strips the marker and styles the paragraph. There is no
+keyword heuristic anywhere in the rendering path.
 
 The raw HTML pages are in `sources/raw/` for reference.
 
 ## Licence and credit
 
 Latin and Spanish liturgical texts: courtesy of mercaba.org's digital library of the *Misal Hispano-Mozárabe* (Conferencia Episcopal Española, 1991). English translation and site code: released for free use; attribution welcome.
-# missale-mixtum

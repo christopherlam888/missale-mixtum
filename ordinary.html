@@ -22,16 +22,16 @@
 <body data-page="ordinary">
 <div class="wrap">
 
-<header class="page-head">
-  <h1>The Ordinary of the Mass</h1>
-  <p class="lede">Ordo Missae of the Hispano-Mozarabic rite, 1991 typical text: forty-seven numbered items in eight parts, Latin always on the left, a translation always on the right.</p>
+<header class="page-head" id="pageHead">
+  <h1 id="pageTitle">The Ordinary of the Mass</h1>
+  <p class="lede" id="pageLede">Ordo Missae of the Hispano-Mozarabic rite, 1991 typical text: forty-seven numbered items in eight parts, Latin always on the left, a translation always on the right.</p>
   <hr class="rule">
 </header>
 
 <nav class="ord-nav" id="ordNav" aria-label="Parts of the Mass"></nav>
 
 <div class="pair-controls">
-  <span class="footnote">Right-hand column:</span>
+  <span class="footnote" id="pairFootnote">Right-hand column:</span>
   <div class="seg" role="group" aria-label="Translation language">
     <button type="button" data-pair="en" id="pairEn">English</button>
     <button type="button" data-pair="es" id="pairEs">Español</button>
@@ -43,17 +43,17 @@
 
 <hr class="hairline">
 
-<section>
-  <h2>Notes on the text</h2>
-  <p>Rubrics describe what the priest, deacon, choir and people do; they are printed in the smaller indented type. Lines in small capitals are sung titles of variable pieces: the <em>Prælegendum</em>, <em>Illatio</em>, <em>Sacrificium</em> and the rest, whose proper texts for each day stand in the missal's Proper, not here. Where the Proper supplies an alternative (for instance the nine alternate <em>Completuriæ</em> prayers at the end), the Ordinary prints them all, and the choice belongs to the celebrant.</p>
-  <p>A few habits of the rite stand out against its Roman counterpart. The fraction follows the creed, not the Our Father; the sign of peace comes before the Eucharistic prayer; the priest's private prayers are few; and each great prayer ends with one of the rite's short doxologies, of which <em>Per misericordiam ipsius Dei nostri, qui est benedictus et vivit et omnia regit in sæcula sæculorum</em> is the one you will meet most often.</p>
+<section id="notesSection">
+  <h2 id="notesTitle">Notes on the text</h2>
+  <p id="notesP1">Rubrics describe what the priest, deacon, choir and people do; they are printed in the smaller indented type. Lines in small capitals are sung titles of variable pieces: the <em>Prælegendum</em>, <em>Illatio</em>, <em>Sacrificium</em> and the rest, whose proper texts for each day stand in the missal's Proper, not here. Where the Proper supplies an alternative (for instance the nine alternate <em>Completuriæ</em> prayers at the end), the Ordinary prints them all, and the choice belongs to the celebrant.</p>
+  <p id="notesP2">A few habits of the rite stand out against its Roman counterpart. The fraction follows the creed, not the Our Father; the sign of peace comes before the Eucharistic prayer; the priest's private prayers are few; and each great prayer ends with one of the rite's short doxologies, of which <em>Per misericordiam ipsius Dei nostri, qui est benedictus et vivit et omnia regit in sæcula sæculorum</em> is the one you will meet most often.</p>
 </section>
 
 </div>
 
 <footer class="site-footer">
   <div class="wrap">
-    <p>Text: <em>Misal Hispano-Mozárabe</em> (1991) via <a href="https://www.mercaba.org/LITURGIA/Mozarabe/ordinario_latin.htm">mercaba.org</a>. English translation prepared for this site and offered for reference.</p>
+    <p id="footerText">Text: <em>Misal Hispano-Mozárabe</em> (1991) via <a href="https://www.mercaba.org/LITURGIA/Mozarabe/ordinario_latin.htm">mercaba.org</a>. English translation prepared for this site and offered for reference.</p>
   </div>
 </footer>
 
@@ -67,8 +67,21 @@
   var pair = window.mm.getPair();
   var sideLang = pair === "en" ? "english" : "castellano";
   var sideName = pair === "en" ? "English" : "Español";
+  var UI = window.mm.ui[pair] || window.mm.ui.en;
 
+  /* ---------- page chrome strings ---------- */
+  document.getElementById("pageTitle").textContent = UI.page.title;
+  document.getElementById("pageLede").textContent = UI.page.lede;
+  document.getElementById("pairFootnote").textContent = UI.ordinary.footnote;
+  document.getElementById("notesTitle").textContent = UI.notes.title;
+  document.getElementById("notesP1").textContent = UI.notes.p1;
+  document.getElementById("notesP2").textContent = UI.notes.p2;
+  document.getElementById("footerText").innerHTML = UI.footnote.ordinary;
+  document.title = UI.page.docTitle;
   var nav = document.getElementById("ordNav");
+  nav.setAttribute("aria-label", UI.ordinary.navLabel);
+
+  /* ---------- section navigation ---------- */
   SECTIONS.forEach(function (s, i) {
     var b = document.createElement("button");
     b.type = "button";
@@ -84,9 +97,11 @@
   });
 
   document.getElementById(pair === "en" ? "pairEn" : "pairEs").setAttribute("aria-pressed", "true");
-  document.getElementById("pairHint").textContent = "Latin stays on the left · " + sideName + " on the right";
+  document.getElementById("pairHint").textContent = UI.ordinary.hint.replace("{side}", sideName);
   document.getElementById("pairEn").addEventListener("click", function () { window.mm.setPair("en"); });
   document.getElementById("pairEs").addEventListener("click", function () { window.mm.setPair("es"); });
+
+  /* ---------- rendering with aligned item rows ---------- */
 
   function splitBlocks(text) {
     /* Strip a leading CAPS section title (e.g. "RITUS INITIALES") if present. */
@@ -104,29 +119,42 @@
     return blocks;
   }
 
-  function renderSide(langKey, secText, secName) {
-    var blocks = splitBlocks(secText);
-    var html = '<div class="reader-side">';
-    blocks.forEach(function (b) {
-      html += '<div class="block">';
-      if (b.num) html += '<span class="num">' + b.num + "</span>";
-      html += '<div class="lines">' + window.mm.renderOrdinaryBlock(b.text, langKey) + "</div></div>";
+  function renderSection(secId) {
+    var meta = SECTIONS.filter(function (s) { return s.id === secId; })[0];
+    var latBlocks = splitBlocks(ORD.latin[secId]);
+    var sideBlocks = splitBlocks(ORD[sideLang][secId]);
+    /* match items by number: latin is the anchor; side joins by number */
+    var sideByNum = {};
+    sideBlocks.forEach(function (b) { if (b.num) sideByNum[b.num] = b.text; });
+    var html = "";
+    latBlocks.forEach(function (b) {
+      var sideText = sideByNum[b.num] !== undefined ? sideByNum[b.num] : "";
+      html +=
+        '<div class="pair-row">' +
+        '<div class="pair-cell lat">' +
+        '<span class="num">' + b.num + "</span>" +
+        '<div class="lines">' + window.mm.renderOrdinaryBlock(b.text, "latin") + "</div>" +
+        "</div>" +
+        '<div class="pair-cell side">' +
+        '<span class="num">' + b.num + "</span>" +
+        '<div class="lines">' + window.mm.renderOrdinaryBlock(sideText, sideLang) + "</div>" +
+        "</div>" +
+        "</div>";
     });
-    return html + "</div>";
+    return {
+      headLat: meta.names.latin,
+      headSide: pair === "en" ? meta.names.english : meta.names.spanish,
+      rows: html
+    };
   }
 
   function show(secId) {
-    var meta = null;
-    SECTIONS.forEach(function (s) { if (s.id === secId) meta = s; });
-    var latKey = meta.id;
+    var r = renderSection(secId);
     var reader = document.getElementById("reader");
-    var latName = meta.names.latin;
-    var sideName2 = pair === "en" ? meta.names.english : meta.names.spanish;
     reader.innerHTML =
-      '<div class="pair-head"><span>' + window.mm.esc(latName) + "</span>" +
-      '<span class="pair-head-side">' + window.mm.esc(sideName2) + "</span></div>" +
-      renderSide("latin", ORD.latin[latKey]) +
-      renderSide(sideLang, ORD[sideLang][latKey]);
+      '<div class="pair-head"><span>' + window.mm.esc(r.headLat) + "</span>" +
+      '<span class="pair-head-side">' + window.mm.esc(r.headSide) + "</span></div>" +
+      r.rows;
     reader.scrollIntoView({ behavior: "smooth", block: "start" });
   }
 

@@ -23,19 +23,19 @@
 <div class="wrap">
 
 <header class="page-head">
-  <h1>General Calendar</h1>
-  <p class="lede">Calendarium generale of the rite: the fixed feasts of the sanctorale, kept on their calendar days, with each entry given in Latin and in the translation of your choice. 138 of the year's 365 days carry a saint or a mystery.</p>
+  <h1 id="pageTitle">General Calendar</h1>
+  <p class="lede" id="pageLede"></p>
   <hr class="rule">
 </header>
 
 <div class="pair-controls">
-  <span class="footnote">Language:</span>
+  <span class="footnote" id="pairFootnote">Language:</span>
   <div class="seg" role="group" aria-label="Language">
     <button type="button" data-pair="en" id="pairEn">English</button>
     <button type="button" data-pair="es" id="pairEs">Español</button>
     <button type="button" data-pair="lat" id="pairLat">Latin only</button>
   </div>
-  <span class="footnote">Days with no entry are blank in the missal's calendar.</span>
+  <span class="footnote" id="pairHint"></span>
 </div>
 
 <nav class="month-tabs" id="monthTabs" aria-label="Months"></nav>
@@ -43,7 +43,7 @@
 <div class="cal-table-wrap">
   <table class="cal" id="calTable">
     <thead>
-      <tr><th>Day</th><th>Latin</th><th id="colSide">English</th><th>Rank</th></tr>
+      <tr><th id="thDay">Day</th><th>Latin</th><th id="colSide">English</th><th id="thRank">Rank</th></tr>
     </thead>
     <tbody id="calBody"></tbody>
   </table>
@@ -52,16 +52,16 @@
 <hr class="hairline">
 
 <section>
-  <h2>Ranks and the Mozarabic year</h2>
-  <p>The calendar knows three ranks: <em>sollemnitas</em> for the greatest days, <em>festivitas</em> for feasts, and <em>memoria</em> for memorials. Entries in capitals in the Latin are the rite's own capitals: saints of Spain above all, from the Holy Innocents of 8 January (kept twice a year, at Bethlehem's date in December and again with the Spanish martyrs' calendar in January) to St Leocadia of Toledo on 9 December, whose basilica Cisneros rebuilt for the Mozarabic congregation.</p>
-  <p>The movable cycle, Advent through Pentecost and the Sundays after, is not on this page. Its propers fill the missal's <em>Proprium de Tempore</em>, and the Proper's calendar references point into that book. What stands here are the fixed commemorations, which the rite keeps distinct from the temporal cycle so that no saint displaces a Sunday of Lent or Eastertide.</p>
+  <h2 id="ranksTitle">Ranks and the Mozarabic year</h2>
+  <p id="ranksP1"></p>
+  <p id="ranksP2"></p>
 </section>
 
 </div>
 
 <footer class="site-footer">
   <div class="wrap">
-    <p>Calendar text: <em>Calendarium Hispano-Mozarabicum Generale</em> via <a href="https://www.mercaba.org/LITURGIA/Mozarabe/calendarium_latin1.htm">mercaba.org</a>. English renderings of the Latin entries prepared for this site.</p>
+    <p id="footerText"></p>
   </div>
 </footer>
 
@@ -72,6 +72,7 @@
   "use strict";
   var CAL = window.DATA.calendar;
   var MONTHS = CAL.months;
+  var UI = window.mm.ui[window.mm.getPair() === "es" ? "es" : "en"];
 
   var params = new URLSearchParams(window.location.search);
   var langParam = params.get("lang");
@@ -80,9 +81,27 @@
   var pair;
   try { pair = langParam || localStorage.getItem("mm-lang") || "en"; }
   catch (e) { pair = "en"; }
+  if (pair !== "es" && pair !== "en" && pair !== "lat") pair = "en";
 
   function langKey() { return pair === "es" ? "castellano" : "english"; }
   function sideName() { return pair === "es" ? "Español" : "English"; }
+  function T() { return window.mm.ui[pair === "es" ? "es" : "en"]; }
+
+  /* ---- static chrome text ---- */
+  document.title = T().calendar.docTitle;
+  document.getElementById("pageTitle").textContent = T().calendar.title;
+  document.getElementById("pageLede").textContent = T().calendar.lede;
+  document.getElementById("pairFootnote").textContent = T().calendar.langLabel;
+  document.getElementById("pairHint").textContent = T().calendar.hint;
+  document.getElementById("pairEn").textContent = T().calendar.btnEn;
+  document.getElementById("pairEs").textContent = T().calendar.btnEs;
+  document.getElementById("pairLat").textContent = T().calendar.btnLat;
+  document.getElementById("thDay").textContent = T().calendar.thDay;
+  document.getElementById("thRank").textContent = T().calendar.thRank;
+  document.getElementById("ranksTitle").textContent = T().calendar.ranksTitle;
+  document.getElementById("ranksP1").textContent = T().calendar.ranksP1;
+  document.getElementById("ranksP2").textContent = T().calendar.ranksP2;
+  document.getElementById("footerText").innerHTML = T().calendar.footer;
 
   var curMonth = MONTHS.some(function (m) { return m.id === monthParam; }) ? monthParam : MONTHS[0].id;
 
@@ -124,7 +143,6 @@
     var latEntries = CAL.latin[curMonth];
 
     document.getElementById("colSide").textContent = sideName();
-    var months = { en: 0, es: 0, lat: 1 }; // placeholder, unused
 
     var body = document.getElementById("calBody");
     var html = "";
