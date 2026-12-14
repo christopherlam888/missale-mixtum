@@ -1,0 +1,5555 @@
+{
+ "latin": {
+  "Ianuarius": [
+   {
+    "d": 1,
+    "t": "IN CIRCUMCISIONE DOMINI",
+    "r": "Sollemnitas"
+   },
+   {
+    "d": 2,
+    "t": "In initio anni",
+    "r": "Memoria"
+   },
+   {
+    "d": 3,
+    "t": "S. IOSEPH, SPONSI SANCTÆ MARIÆ VIRGINIS",
+    "r": "Sollemnitas"
+   },
+   {
+    "d": 4,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 5,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 6,
+    "t": "IN APPARITIONE DOMINI",
+    "r": "Sollemnitas"
+   },
+   {
+    "d": 7,
+    "t": "Ss. Iuliani et Basilissæ, martyrum",
+    "r": "Memoria"
+   },
+   {
+    "d": 8,
+    "t": "ALLISIONIS INFANTIUM",
+    "r": "Festivitas"
+   },
+   {
+    "d": 9,
+    "t": "Ss. Quadraginta Martyrum",
+    "r": "Memoria"
+   },
+   {
+    "d": 10,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 11,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 12,
+    "t": "S. Victoriani, confessoris",
+    "r": ""
+   },
+   {
+    "d": 13,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 14,
+    "t": "S. IULIANI, EPISCOPI TOLETANI",
+    "r": "Festivitas"
+   },
+   {
+    "d": 15,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 16,
+    "t": "S. Marcelli, papæ et martyris / S. Quirici, episcopi",
+    "r": ""
+   },
+   {
+    "d": 17,
+    "t": "S. Antonii, anacoretæ",
+    "r": ""
+   },
+   {
+    "d": 18,
+    "t": "S. Sulpicii, episcopi",
+    "r": ""
+   },
+   {
+    "d": 19,
+    "t": "S. Sebastiani, martyris",
+    "r": "Memoria"
+   },
+   {
+    "d": 20,
+    "t": "S. Agnetis, virginis et martyris",
+    "r": "Memoria"
+   },
+   {
+    "d": 21,
+    "t": "SS. FRUCTUOSI, AUGURII ET EULOGII, MARTYRUM",
+    "r": "Festivitas"
+   },
+   {
+    "d": 22,
+    "t": "S. VICENTII, DIACONI ET MARTYRIS",
+    "r": "Festivitas"
+   },
+   {
+    "d": 23,
+    "t": "S. ILDEPHONSI, EPISCOPI TOLETANI",
+    "r": "Sollemnitas"
+   },
+   {
+    "d": 24,
+    "t": "Ss. Babilæ et trium puerorum, martyrum",
+    "r": "Memoria"
+   },
+   {
+    "d": 25,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 26,
+    "t": "S. Paulæ, eremitæ",
+    "r": ""
+   },
+   {
+    "d": 27,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 28,
+    "t": "S. Tyrsi, martyris",
+    "r": "Memoria"
+   },
+   {
+    "d": 29,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 30,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 31,
+    "t": "",
+    "r": ""
+   }
+  ],
+  "Februarius": [
+   {
+    "d": 1,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 2,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 3,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 4,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 5,
+    "t": "S. Agathæ, virginis et martyris",
+    "r": "Memoria"
+   },
+   {
+    "d": 6,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 7,
+    "t": "S. Dorotheæ, virginis et martyris",
+    "r": "Memoria"
+   },
+   {
+    "d": 8,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 9,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 10,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 11,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 12,
+    "t": "S. EULALIÆ, VIRGINIS ET MARTYRIS, BARCINONIS",
+    "r": "Festivitas"
+   },
+   {
+    "d": 13,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 14,
+    "t": "S. Valentini, presbyteri et martyris",
+    "r": ""
+   },
+   {
+    "d": 15,
+    "t": "S. Onesimi, discipuli sancti Pauli",
+    "r": ""
+   },
+   {
+    "d": 16,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 17,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 18,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 19,
+    "t": "S. Pantaleonis, martyris",
+    "r": ""
+   },
+   {
+    "d": 20,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 21,
+    "t": "S. Hilarii, episcopi",
+    "r": ""
+   },
+   {
+    "d": 22,
+    "t": "CATHEDRÆ SANCTI PETRI, APOSTOLI",
+    "r": "Festivitas"
+   },
+   {
+    "d": 23,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 24,
+    "t": "S. MATTHIÆ, APOSTOLI",
+    "r": "Festivitas"
+   },
+   {
+    "d": 25,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 26,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 27,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 28,
+    "t": "",
+    "r": ""
+   }
+  ],
+  "Martius": [
+   {
+    "d": 1,
+    "t": "S. Nicefori, martyris",
+    "r": ""
+   },
+   {
+    "d": 2,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 3,
+    "t": "Ss. Emeterii et Celedonii, martyrum",
+    "r": "Memoria"
+   },
+   {
+    "d": 4,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 5,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 6,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 7,
+    "t": "Ss. Perpetuæ et Felicitatis, martyrum",
+    "r": ""
+   },
+   {
+    "d": 8,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 9,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 10,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 11,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 12,
+    "t": "S. Gregorii, papæ",
+    "r": ""
+   },
+   {
+    "d": 13,
+    "t": "S. LEANDRI, EPISCOPI HISPALENSIS",
+    "r": "Festivitas"
+   },
+   {
+    "d": 14,
+    "t": "Ss. Ruderici et Salomonis, martyrum",
+    "r": ""
+   },
+   {
+    "d": 15,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 16,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 17,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 18,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 19,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 20,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 21,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 22,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 23,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 24,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 25,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 26,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 27,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 28,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 29,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 30,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 31,
+    "t": "",
+    "r": ""
+   }
+  ],
+  "Aprilis": [
+   {
+    "d": 1,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 2,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 3,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 4,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 5,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 6,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 7,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 8,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 9,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 10,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 11,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 12,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 13,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 14,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 15,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 16,
+    "t": "Ss. Engratiæ vel decem et octo martyrum cæsaraugustanorum",
+    "r": "Memoria"
+   },
+   {
+    "d": 17,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 18,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 19,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 20,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 21,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 22,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 23,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 24,
+    "t": "S. Gregorii, episcopi / S. Georgii, martyris",
+    "r": ""
+   },
+   {
+    "d": 25,
+    "t": "S. MARCI, EVANGELISTÆ",
+    "r": "Festivitas"
+   },
+   {
+    "d": 26,
+    "t": "S. Thimothei, discipuli sancti Pauli",
+    "r": ""
+   },
+   {
+    "d": 27,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 28,
+    "t": "S. Prudentii, episcopi et martyris",
+    "r": ""
+   },
+   {
+    "d": 29,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 30,
+    "t": "",
+    "r": ""
+   }
+  ],
+  "Maius": [
+   {
+    "d": 1,
+    "t": "SS. TORQUATI ET COMITUM EIUS, EPISCOPORUM ET MARTYRUM",
+    "r": "Festivitas"
+   },
+   {
+    "d": 2,
+    "t": "S. Felicis, diaconi et martyris",
+    "r": "Memoria"
+   },
+   {
+    "d": 3,
+    "t": "INVENTIONIS SANCTÆ CRUCIS",
+    "r": "Festivitas"
+   },
+   {
+    "d": 4,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 5,
+    "t": "S. PHILIPPI, APOSTOLI",
+    "r": "Festivitas"
+   },
+   {
+    "d": 6,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 7,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 8,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 9,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 10,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 11,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 12,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 13,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 14,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 15,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 16,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 17,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 18,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 19,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 20,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 21,
+    "t": "S. Mancii, martyris",
+    "r": ""
+   },
+   {
+    "d": 22,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 23,
+    "t": "S. Desiderii, episcopi et martyris",
+    "r": ""
+   },
+   {
+    "d": 24,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 25,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 26,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 27,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 28,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 29,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 30,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 31,
+    "t": "",
+    "r": ""
+   }
+  ],
+  "Iunius": [
+   {
+    "d": 1,
+    "t": "Ss. Eulogii, presbyteri, et Leocriciæ, virginis martyrum",
+    "r": ""
+   },
+   {
+    "d": 2,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 3,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 4,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 5,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 6,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 7,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 8,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 9,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 10,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 11,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 12,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 13,
+    "t": "Ss. Quirici et Iulitæ, martyrum",
+    "r": ""
+   },
+   {
+    "d": 14,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 15,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 16,
+    "t": "Ss. Adriani, Nataliæ et comitum, martyrum",
+    "r": "Memoria"
+   },
+   {
+    "d": 17,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 18,
+    "t": "Ss. Cyriaci et Paulæ, martyrum",
+    "r": "Memoria"
+   },
+   {
+    "d": 19,
+    "t": "Ss. Gervasii et Protasii, martyrum",
+    "r": "Memoria"
+   },
+   {
+    "d": 20,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 21,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 22,
+    "t": "S. Paulini nolensis, episcopi",
+    "r": ""
+   },
+   {
+    "d": 23,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 24,
+    "t": "NATIVITATIS SANCTI IOANNIS BAPTISTÆ",
+    "r": "Sollemnitas"
+   },
+   {
+    "d": 25,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 26,
+    "t": "S. Pelagii, martyris",
+    "r": "Memoria"
+   },
+   {
+    "d": 27,
+    "t": "S. Zoili, martyris",
+    "r": "Memoria"
+   },
+   {
+    "d": 28,
+    "t": "S. Iulianæ, virginis et martyris",
+    "r": ""
+   },
+   {
+    "d": 29,
+    "t": "SS. PETRI ET PAULI, APOSTOLORUM",
+    "r": "Sollemnitas"
+   },
+   {
+    "d": 30,
+    "t": "",
+    "r": ""
+   }
+  ],
+  "Iulius": [
+   {
+    "d": 1,
+    "t": "SS. SIMONIS ET IUDÆ, APOSTOLORUM",
+    "r": "Festivitas"
+   },
+   {
+    "d": 2,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 3,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 4,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 5,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 6,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 7,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 8,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 9,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 10,
+    "t": "S. Christophori, martyris",
+    "r": "Memoria"
+   },
+   {
+    "d": 11,
+    "t": "S. Benedicti, abbatis",
+    "r": ""
+   },
+   {
+    "d": 12,
+    "t": "S. Martianæ, virginis et martyris",
+    "r": "Memoria"
+   },
+   {
+    "d": 13,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 14,
+    "t": "S. Theodori, martyris",
+    "r": ""
+   },
+   {
+    "d": 15,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 16,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 17,
+    "t": "SS. IUSTÆ ET RUFINÆ, VIRGINUM ET MARTYRUM",
+    "r": "Festivitas"
+   },
+   {
+    "d": 18,
+    "t": "S. Marinæ, virginis et martyris",
+    "r": "Memoria"
+   },
+   {
+    "d": 19,
+    "t": "Ss. Sperati et comitum, martyrum",
+    "r": "Memoria"
+   },
+   {
+    "d": 20,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 21,
+    "t": "S. Victoris, martyris",
+    "r": ""
+   },
+   {
+    "d": 22,
+    "t": "S. Mariæ Magdalenæ, confessoris",
+    "r": "Memoria"
+   },
+   {
+    "d": 23,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 24,
+    "t": "S. BARTHOLOMÆI, APOSTOLI",
+    "r": "Festivitas"
+   },
+   {
+    "d": 25,
+    "t": "S. Cucuphatis, martyris",
+    "r": "Memoria"
+   },
+   {
+    "d": 26,
+    "t": "S. Christinæ, virginis et martyris",
+    "r": "Memoria"
+   },
+   {
+    "d": 27,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 28,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 29,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 30,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 31,
+    "t": "",
+    "r": ""
+   }
+  ],
+  "Augustus": [
+   {
+    "d": 1,
+    "t": "S. Felicis gerundensis, martyris / vel S. Felicis et Ss. Maccabeorum, martyrum",
+    "r": "Memoria / Memoria"
+   },
+   {
+    "d": 2,
+    "t": "Ss. Centollæ et Helenæ, virginum et martyrum",
+    "r": ""
+   },
+   {
+    "d": 3,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 4,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 5,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 6,
+    "t": "SS. IUSTI ET PASTORIS, MARTYRUM",
+    "r": "Festivitas"
+   },
+   {
+    "d": 7,
+    "t": "S. Mametis, martyris",
+    "r": "Memoria"
+   },
+   {
+    "d": 8,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 9,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 10,
+    "t": "Ss. Xysti et Laurentii, martyrum",
+    "r": "Memoria"
+   },
+   {
+    "d": 11,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 12,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 13,
+    "t": "S. Hippolyti, martyris",
+    "r": "Memoria"
+   },
+   {
+    "d": 14,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 15,
+    "t": "ASSUMPTIONIS SANCTÆ MARIÆ VIRGINIS",
+    "r": "Sollemnitas"
+   },
+   {
+    "d": 16,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 17,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 18,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 19,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 20,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 21,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 22,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 23,
+    "t": "Ss. Claudii et comitum, martyrum",
+    "r": ""
+   },
+   {
+    "d": 24,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 25,
+    "t": "S. Genesii, martyris",
+    "r": "Memoria"
+   },
+   {
+    "d": 26,
+    "t": "S. Gerontii, episcopi",
+    "r": "Memoria"
+   },
+   {
+    "d": 27,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 28,
+    "t": "S. Augustini, episcopi",
+    "r": "Memoria"
+   },
+   {
+    "d": 29,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 30,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 31,
+    "t": "",
+    "r": ""
+   }
+  ],
+  "September": [
+   {
+    "d": 1,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 2,
+    "t": "S. Antonini, martyris",
+    "r": ""
+   },
+   {
+    "d": 3,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 4,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 5,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 6,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 7,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 8,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 9,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 10,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 11,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 12,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 13,
+    "t": "Littaniæ ante diem sancti Cipriani, episcopi",
+    "r": "Memoria"
+   },
+   {
+    "d": 14,
+    "t": "S. CYPRIANI, EPISCOPI",
+    "r": "Festivitas"
+   },
+   {
+    "d": 15,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 16,
+    "t": "S. Euphemiæ, virginis et martyris",
+    "r": "Memoria"
+   },
+   {
+    "d": 17,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 18,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 19,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 20,
+    "t": "S. Candidæ, virginis et martyris",
+    "r": "Memoria"
+   },
+   {
+    "d": 21,
+    "t": "S. MATTHÆI, APOSTOLI",
+    "r": "Festivitas"
+   },
+   {
+    "d": 22,
+    "t": "Ss. Mauritii et comitum, martyrum",
+    "r": ""
+   },
+   {
+    "d": 23,
+    "t": "S. Teclæ, virginis et martyris",
+    "r": ""
+   },
+   {
+    "d": 24,
+    "t": "Decollationis sancti Ioannis, martyris",
+    "r": "Memoria"
+   },
+   {
+    "d": 25,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 26,
+    "t": "S. Eusebii, episcopi",
+    "r": ""
+   },
+   {
+    "d": 27,
+    "t": "Ss. Adulfi et Ioannis, martyrum",
+    "r": ""
+   },
+   {
+    "d": 28,
+    "t": "S. Michaelis, archangeli",
+    "r": "Memoria"
+   },
+   {
+    "d": 29,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 30,
+    "t": "S. Hieronymi, presbyteri",
+    "r": "Memoria"
+   }
+  ],
+  "October": [
+   {
+    "d": 1,
+    "t": "Ss. Verissimi, Maximæ et Iuliæ, martyrum",
+    "r": "Memoria"
+   },
+   {
+    "d": 2,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 3,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 4,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 5,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 6,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 7,
+    "t": "Ss. Sergii et Bacchi, martyrum",
+    "r": ""
+   },
+   {
+    "d": 8,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 9,
+    "t": "Ss. Dionysii et comitum, martyrum",
+    "r": ""
+   },
+   {
+    "d": 10,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 11,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 12,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 13,
+    "t": "Ss. Fausti, Ianuarii et Martialis, martyrum",
+    "r": "Memoria"
+   },
+   {
+    "d": 14,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 15,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 16,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 17,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 18,
+    "t": "S. LUCÆ, EVANGELISTE",
+    "r": "Festivitas"
+   },
+   {
+    "d": 19,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 20,
+    "t": "S. Erenæ, virginis et martyris",
+    "r": ""
+   },
+   {
+    "d": 21,
+    "t": "Ss. Nunilonis et Alodiæ, virginum et martyrum",
+    "r": ""
+   },
+   {
+    "d": 22,
+    "t": "Ss. Cosmæ et Damiani, martyrum",
+    "r": "Memoria"
+   },
+   {
+    "d": 23,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 24,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 25,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 26,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 27,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 28,
+    "t": "SS. FRATRUM VICENTII, SABINÆ ET CHRISTETÆ, MARTYRUM",
+    "r": "Festivitas"
+   },
+   {
+    "d": 29,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 30,
+    "t": "S. Marcelli, martyris",
+    "r": ""
+   },
+   {
+    "d": 31,
+    "t": "Ss. Claudii, Lupercii et Victorici, martyrum",
+    "r": ""
+   }
+  ],
+  "November": [
+   {
+    "d": 1,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 2,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 3,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 4,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 5,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 6,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 7,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 8,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 9,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 10,
+    "t": "Littaniæ ante diem sancti Martini, episcopi",
+    "r": "Memoria"
+   },
+   {
+    "d": 11,
+    "t": "S. MARTINI, EPISCOPI",
+    "r": "Festivitas"
+   },
+   {
+    "d": 12,
+    "t": "S. Æmiliani, abbatis",
+    "r": "Memoria"
+   },
+   {
+    "d": 13,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 14,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 15,
+    "t": "S. EUGENII, EPISCOPI TOLETANI",
+    "r": "Festivitas"
+   },
+   {
+    "d": 16,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 17,
+    "t": "S. ACISCLI, MARTYRIS",
+    "r": "Festivitas"
+   },
+   {
+    "d": 18,
+    "t": "S. Romani, martyris",
+    "r": "Memoria"
+   },
+   {
+    "d": 19,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 20,
+    "t": "S. Crispini, episcopi",
+    "r": "Memoria"
+   },
+   {
+    "d": 21,
+    "t": "S. Longini, martyris",
+    "r": ""
+   },
+   {
+    "d": 22,
+    "t": "S. Cæciliæ, virginis et martyris",
+    "r": "Memoria"
+   },
+   {
+    "d": 23,
+    "t": "S. Clementis, papæ et martyris",
+    "r": "Memoria"
+   },
+   {
+    "d": 24,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 25,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 26,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 27,
+    "t": "Ss. Facundi et Primitivi, martyrum",
+    "r": ""
+   },
+   {
+    "d": 28,
+    "t": "S. Caprasi, episcopi et martyris",
+    "r": ""
+   },
+   {
+    "d": 29,
+    "t": "S. Saturnini, episcopi et martyris",
+    "r": "Memoria"
+   },
+   {
+    "d": 30,
+    "t": "S. ANDRÆ, APOSTOLI",
+    "r": "Festivitas"
+   }
+  ],
+  "December": [
+   {
+    "d": 1,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 2,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 3,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 4,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 5,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 6,
+    "t": "SS. Apolonii et comitum eius, martyrum",
+    "r": ""
+   },
+   {
+    "d": 7,
+    "t": "S. Nicolai, episcopi / S. Ambrosii, episcopi",
+    "r": ""
+   },
+   {
+    "d": 8,
+    "t": "CONCEPTIONIS SANCTÆ MARIÆ VIRGINIS",
+    "r": "Sollemnitas"
+   },
+   {
+    "d": 9,
+    "t": "S. LEOCADIÆ, VIRGINIS ET CONFESSORIS",
+    "r": "Festivitas"
+   },
+   {
+    "d": 10,
+    "t": "S. EULALIÆ EMERITENSIS, VIRGINIS ET MARTYRIS",
+    "r": "Festivitas"
+   },
+   {
+    "d": 11,
+    "t": "S. Pauli, confessoris",
+    "r": ""
+   },
+   {
+    "d": 12,
+    "t": "S. Luciæ, virginis et martyris",
+    "r": ""
+   },
+   {
+    "d": 13,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 14,
+    "t": "Ss. Iusti et Abundii, martyrum",
+    "r": "Memoria"
+   },
+   {
+    "d": 15,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 16,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 17,
+    "t": "Ss. Alexandri et comitum eius, martyrum",
+    "r": ""
+   },
+   {
+    "d": 18,
+    "t": "SANCTÆ MARIÆ",
+    "r": "Sollemnitas"
+   },
+   {
+    "d": 19,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 20,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 21,
+    "t": "S. THOMÆ, APOSTOLI",
+    "r": ""
+   },
+   {
+    "d": 22,
+    "t": "S. ISIDORI, EPISCOPI HISPALENSIS",
+    "r": "Sollemnitas"
+   },
+   {
+    "d": 23,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 24,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 25,
+    "t": "IN NATIVITATE DOMINI",
+    "r": "Sollemnitas"
+   },
+   {
+    "d": 26,
+    "t": "S. STEPHANI, LEVITÆ ET MARTYRIS",
+    "r": "Festivitas"
+   },
+   {
+    "d": 27,
+    "t": "S. Eugeniæ, virginis et martyris",
+    "r": "Memoria"
+   },
+   {
+    "d": 28,
+    "t": "S. IACOBI FRATRIS DOMINI, APOSTOLI",
+    "r": "Festivitas"
+   },
+   {
+    "d": 29,
+    "t": "S. IOANNIS, APOSTOLI ET EVANGELISTÆ",
+    "r": "Festivitas"
+   },
+   {
+    "d": 30,
+    "t": "S. IACOBI FRATRIS SANCTI IOANNIS, APOSTOLI",
+    "r": "Festivitas"
+   },
+   {
+    "d": 31,
+    "t": "S. Columbæ, virginis et martyris",
+    "r": "Memoria"
+   }
+  ]
+ },
+ "castellano": {
+  "Enero": [
+   {
+    "d": 1,
+    "t": "CIRCUNCISIÓN DEL SEÑOR",
+    "r": "Solemnidad"
+   },
+   {
+    "d": 2,
+    "t": "Inicio del año",
+    "r": "Memoria"
+   },
+   {
+    "d": 3,
+    "t": "S. JOSÉ, ESPOSO DE SANTA MARÍA VIRGEN",
+    "r": "Solemnidad"
+   },
+   {
+    "d": 4,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 5,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 6,
+    "t": "APARICIÓN DEL SEÑOR",
+    "r": "Solemnidad"
+   },
+   {
+    "d": 7,
+    "t": "Stos. Julián y Basilisa, mártires",
+    "r": "Memoria"
+   },
+   {
+    "d": 8,
+    "t": "MARTIRIO DE LOS NIÑOS DE BELÉN (INOCENTES)",
+    "r": "Fiesta"
+   },
+   {
+    "d": 9,
+    "t": "Stos. Cuarenta Mártires de Sebaste",
+    "r": "Memoria"
+   },
+   {
+    "d": 10,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 11,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 12,
+    "t": "S. Victoriano, confesor",
+    "r": ""
+   },
+   {
+    "d": 13,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 14,
+    "t": "S. JULIÁN, OBISPO DE TOLEDO",
+    "r": "Fiesta"
+   },
+   {
+    "d": 15,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 16,
+    "t": "S. Marcelo, papa y mártir / S. Quirico, obispo",
+    "r": ""
+   },
+   {
+    "d": 17,
+    "t": "S. Antonio, anacoreta",
+    "r": ""
+   },
+   {
+    "d": 18,
+    "t": "S. Sulpicio, obispo",
+    "r": ""
+   },
+   {
+    "d": 19,
+    "t": "S. Sebastián, mártir",
+    "r": "Memoria"
+   },
+   {
+    "d": 20,
+    "t": "Sta. Inés, virgen y mártir",
+    "r": "Memoria"
+   },
+   {
+    "d": 21,
+    "t": "STOS. FRUCTUOSO, AUGURIO Y EULOGIO, MÁRTIRES",
+    "r": "Fiesta"
+   },
+   {
+    "d": 22,
+    "t": "S. VICENTE, DIÁCONO Y MÁRTIR",
+    "r": "Fiesta"
+   },
+   {
+    "d": 23,
+    "t": "S. ILDEFONSO, OBISPO DE TOLEDO",
+    "r": "Solemnidad"
+   },
+   {
+    "d": 24,
+    "t": "Stos. Babil y los tres niños, mártires",
+    "r": "Memoria"
+   },
+   {
+    "d": 25,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 26,
+    "t": "Sta. Paula, eremita",
+    "r": ""
+   },
+   {
+    "d": 27,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 28,
+    "t": "S. Tirso, mártir",
+    "r": "Memoria"
+   },
+   {
+    "d": 29,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 30,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 31,
+    "t": "",
+    "r": ""
+   }
+  ],
+  "Febrero": [
+   {
+    "d": 1,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 2,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 3,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 4,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 5,
+    "t": "Sta. Ágata, virgen y mártir",
+    "r": "Memoria"
+   },
+   {
+    "d": 6,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 7,
+    "t": "Sta. Dorotea, virgen y mártir",
+    "r": "Memoria"
+   },
+   {
+    "d": 8,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 9,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 10,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 11,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 12,
+    "t": "STA. EULALIA DE BARCELONA, VIRGEN Y MÁRTIR",
+    "r": "Fiesta"
+   },
+   {
+    "d": 13,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 14,
+    "t": "S. Valentín, presbítero y mártir",
+    "r": ""
+   },
+   {
+    "d": 15,
+    "t": "S. Onésimo, discipulo de san Pablo",
+    "r": ""
+   },
+   {
+    "d": 16,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 17,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 18,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 19,
+    "t": "S. Pantaleón, mártir",
+    "r": ""
+   },
+   {
+    "d": 20,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 21,
+    "t": "S. Hilario, obispo",
+    "r": ""
+   },
+   {
+    "d": 22,
+    "t": "CÁTEDRA DE SAN PEDRO, APÓSTOL",
+    "r": "Fiesta"
+   },
+   {
+    "d": 23,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 24,
+    "t": "S. MATÍAS, APÓSTOL",
+    "r": "Fiesta"
+   },
+   {
+    "d": 25,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 26,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 27,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 28,
+    "t": "",
+    "r": ""
+   }
+  ],
+  "Marzo": [
+   {
+    "d": 1,
+    "t": "S. Nicéforo, mártir",
+    "r": ""
+   },
+   {
+    "d": 2,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 3,
+    "t": "Stos. Emeterio y Celedonio, mártires",
+    "r": "Memoria"
+   },
+   {
+    "d": 4,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 5,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 6,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 7,
+    "t": "Stas. Perpetua y Felicidad, mártires",
+    "r": ""
+   },
+   {
+    "d": 8,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 9,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 10,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 11,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 12,
+    "t": "S. Gregorio, papa",
+    "r": ""
+   },
+   {
+    "d": 13,
+    "t": "S. LEANDRO, OBISPO DE SEVILLA",
+    "r": "Fiesta"
+   },
+   {
+    "d": 14,
+    "t": "Stos. Rodrigo y Salomón, mártires",
+    "r": ""
+   },
+   {
+    "d": 15,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 16,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 17,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 18,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 19,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 20,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 21,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 22,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 23,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 24,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 25,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 26,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 27,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 28,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 29,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 30,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 31,
+    "t": "",
+    "r": ""
+   }
+  ],
+  "Abril": [
+   {
+    "d": 1,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 2,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 3,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 4,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 5,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 6,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 7,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 8,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 9,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 10,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 11,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 12,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 13,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 14,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 15,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 16,
+    "t": "Sta. Engracia y los dieciocho mártires de Zaragoza",
+    "r": "Memoria"
+   },
+   {
+    "d": 17,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 18,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 19,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 20,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 21,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 22,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 23,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 24,
+    "t": "S. Gregorio, obispo / S. Jorge, mártir",
+    "r": ""
+   },
+   {
+    "d": 25,
+    "t": "S. MARCOS, EVANGELISTA",
+    "r": "Fiesta"
+   },
+   {
+    "d": 26,
+    "t": "S. Tiimoteo, discípulo de san Pablo",
+    "r": ""
+   },
+   {
+    "d": 27,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 28,
+    "t": "S. Prudencio, obispo y mártir",
+    "r": ""
+   },
+   {
+    "d": 29,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 30,
+    "t": "",
+    "r": ""
+   }
+  ],
+  "Mayo": [
+   {
+    "d": 1,
+    "t": "STOS. TORCUATO Y COMPAÑEROS, OBISPOS Y MÁRTIRES",
+    "r": "Fiesta"
+   },
+   {
+    "d": 2,
+    "t": "S. Félix, diacono y mártir",
+    "r": "Memoria"
+   },
+   {
+    "d": 3,
+    "t": "INVENCIÓN DE LA SANTA CRUZ",
+    "r": "Fiesta"
+   },
+   {
+    "d": 4,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 5,
+    "t": "S. FELIPE, APÓSTOL",
+    "r": "Fiesta"
+   },
+   {
+    "d": 6,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 7,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 8,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 9,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 10,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 11,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 12,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 13,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 14,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 15,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 16,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 17,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 18,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 19,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 20,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 21,
+    "t": "S. Mancio, mártir",
+    "r": ""
+   },
+   {
+    "d": 22,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 23,
+    "t": "S. Desiderio, obispo y mártir",
+    "r": ""
+   },
+   {
+    "d": 24,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 25,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 26,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 27,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 28,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 29,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 30,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 31,
+    "t": "",
+    "r": ""
+   }
+  ],
+  "Junio": [
+   {
+    "d": 1,
+    "t": "Stos. mártires Eulogio, presbítero y Leocricia, virgen",
+    "r": ""
+   },
+   {
+    "d": 2,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 3,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 4,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 5,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 6,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 7,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 8,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 9,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 10,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 11,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 12,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 13,
+    "t": "Stos. Quirico y Julita, mártires",
+    "r": ""
+   },
+   {
+    "d": 14,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 15,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 16,
+    "t": "Stos. Adrián, Natalia y compañeros mártires",
+    "r": "Memoria"
+   },
+   {
+    "d": 17,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 18,
+    "t": "Stos. Ciríaco y Paula, mártires",
+    "r": "Memoria"
+   },
+   {
+    "d": 19,
+    "t": "Stos. Gervasio y Protasio, mártires",
+    "r": "Memoria"
+   },
+   {
+    "d": 20,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 21,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 22,
+    "t": "S. Paulino de Nola, obispo",
+    "r": ""
+   },
+   {
+    "d": 23,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 24,
+    "t": "NATIVIDAD DE SAN JUAN BAUTISTA",
+    "r": "Solemnidad"
+   },
+   {
+    "d": 25,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 26,
+    "t": "S. Pelagio, mártir",
+    "r": "Memoria"
+   },
+   {
+    "d": 27,
+    "t": "S. Zoilo, mártir",
+    "r": "Memoria"
+   },
+   {
+    "d": 28,
+    "t": "Sta. Juliana, virgen y mártir",
+    "r": ""
+   },
+   {
+    "d": 29,
+    "t": "STOS. PEDRO Y PABLO, APÓSTOLES",
+    "r": "Solemnidad"
+   },
+   {
+    "d": 30,
+    "t": "",
+    "r": ""
+   }
+  ],
+  "Julio": [
+   {
+    "d": 1,
+    "t": "STOS. SIMÓN Y JUDAS, APÓSTOLES",
+    "r": "Fiesta"
+   },
+   {
+    "d": 2,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 3,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 4,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 5,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 6,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 7,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 8,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 9,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 10,
+    "t": "S. Cristóbal, mártir",
+    "r": "Memoria"
+   },
+   {
+    "d": 11,
+    "t": "S. Benito, abad",
+    "r": ""
+   },
+   {
+    "d": 12,
+    "t": "Sta. Marciana, virgen y mártir",
+    "r": "Memoria"
+   },
+   {
+    "d": 13,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 14,
+    "t": "S. Teodoro, mártir",
+    "r": ""
+   },
+   {
+    "d": 15,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 16,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 17,
+    "t": "STAS. JUSTA Y RUFINA, VÍRGENES Y MÁRTIRES",
+    "r": "Fiesta"
+   },
+   {
+    "d": 18,
+    "t": "Sta. Marina, virgen y mártir",
+    "r": "Memoria"
+   },
+   {
+    "d": 19,
+    "t": "Stos. Esperato y compañeros mártires",
+    "r": "Memoria"
+   },
+   {
+    "d": 20,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 21,
+    "t": "S. Victorio, mártir",
+    "r": ""
+   },
+   {
+    "d": 22,
+    "t": "Sta. María Magdalena, confesora",
+    "r": "Memoria"
+   },
+   {
+    "d": 23,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 24,
+    "t": "S. BARTOLOMÉ, APÓSTOL",
+    "r": "Fiesta"
+   },
+   {
+    "d": 25,
+    "t": "S. Cucufate, mártir",
+    "r": "Memoria"
+   },
+   {
+    "d": 26,
+    "t": "Sta. Cristina, virgen y mártir",
+    "r": "Memoria"
+   },
+   {
+    "d": 27,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 28,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 29,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 30,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 31,
+    "t": "",
+    "r": ""
+   }
+  ],
+  "Agosto": [
+   {
+    "d": 1,
+    "t": "S. Félix de Gerona, mártir / o S. Félix y los Stos. Macabeos, mártires",
+    "r": "Memoria / Memoria"
+   },
+   {
+    "d": 2,
+    "t": "Stas. Centola y Helena, vírgenes y mártires",
+    "r": ""
+   },
+   {
+    "d": 3,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 4,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 5,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 6,
+    "t": "STOS. JUSTO Y PASTOR, MÁRTIRES",
+    "r": "Fiesta"
+   },
+   {
+    "d": 7,
+    "t": "S. Mamed, mártir",
+    "r": "Memoria"
+   },
+   {
+    "d": 8,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 9,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 10,
+    "t": "Stos. Sixto y Lorenzo, mártires",
+    "r": "Memoria"
+   },
+   {
+    "d": 11,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 12,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 13,
+    "t": "S. Hipólito, mártir",
+    "r": "Memoria"
+   },
+   {
+    "d": 14,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 15,
+    "t": "ASUNCIÓN DE SANTA MARIA VIRGEN",
+    "r": "Solemnidad"
+   },
+   {
+    "d": 16,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 17,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 18,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 19,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 20,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 21,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 22,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 23,
+    "t": "Stos. Claudio y compañeros mártires",
+    "r": ""
+   },
+   {
+    "d": 24,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 25,
+    "t": "S. Genesio, mártir",
+    "r": "Memoria"
+   },
+   {
+    "d": 26,
+    "t": "S. Geroncio, obispo",
+    "r": "Memoria"
+   },
+   {
+    "d": 27,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 28,
+    "t": "S. Agustín, obispo",
+    "r": "Memoria"
+   },
+   {
+    "d": 29,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 30,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 31,
+    "t": "",
+    "r": ""
+   }
+  ],
+  "Septiembre": [
+   {
+    "d": 1,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 2,
+    "t": "S. Antonino, mártir",
+    "r": ""
+   },
+   {
+    "d": 3,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 4,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 5,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 6,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 7,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 8,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 9,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 10,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 11,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 12,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 13,
+    "t": "Letanías de la víspera de san Cipriano, obispo",
+    "r": "Memoria"
+   },
+   {
+    "d": 14,
+    "t": "S. CIPRIANO, OBISPO",
+    "r": "Fiesta"
+   },
+   {
+    "d": 15,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 16,
+    "t": "Sta. Eufemia, virgen y mártir",
+    "r": "Memoria"
+   },
+   {
+    "d": 17,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 18,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 19,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 20,
+    "t": "Sta. Cándida, virgen y mártir",
+    "r": "Memoria"
+   },
+   {
+    "d": 21,
+    "t": "S. MATEO, APÓSTOL",
+    "r": "Fiesta"
+   },
+   {
+    "d": 22,
+    "t": "Stos. Mauricio y compañeros mártires",
+    "r": ""
+   },
+   {
+    "d": 23,
+    "t": "Sta. Tecla, virgen y mártir",
+    "r": ""
+   },
+   {
+    "d": 24,
+    "t": "Degollación de san Juan, mártir",
+    "r": "Memoria"
+   },
+   {
+    "d": 25,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 26,
+    "t": "S. Eusebio, obispo",
+    "r": ""
+   },
+   {
+    "d": 27,
+    "t": "Stos. Adolfo y Juan, mártires",
+    "r": ""
+   },
+   {
+    "d": 28,
+    "t": "S. Miguel, arcángel",
+    "r": "Memoria"
+   },
+   {
+    "d": 29,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 30,
+    "t": "S. Jerónimo, presbítero",
+    "r": "Memoria"
+   }
+  ],
+  "Octubre": [
+   {
+    "d": 1,
+    "t": "Stos.Verísimo, Máxima y Julia, mártires",
+    "r": "Memoria"
+   },
+   {
+    "d": 2,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 3,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 4,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 5,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 6,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 7,
+    "t": "Stos. Sergio y Baco, mártires",
+    "r": ""
+   },
+   {
+    "d": 8,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 9,
+    "t": "Stos. Dionisio y compañeros mártires",
+    "r": ""
+   },
+   {
+    "d": 10,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 11,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 12,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 13,
+    "t": "Ss. Fausti, Ianuarii y Martialis, mártires",
+    "r": "Memoria"
+   },
+   {
+    "d": 14,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 15,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 16,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 17,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 18,
+    "t": "S. LUCAS, EVANGELISTA",
+    "r": "Fiesta"
+   },
+   {
+    "d": 19,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 20,
+    "t": "Sta. Erena, virgen y mártir",
+    "r": ""
+   },
+   {
+    "d": 21,
+    "t": "Stas. Nunilón y Alodia, vírgenes y mártires",
+    "r": ""
+   },
+   {
+    "d": 22,
+    "t": "Stos. Cosme y Damián, mártires",
+    "r": "Memoria"
+   },
+   {
+    "d": 23,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 24,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 25,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 26,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 27,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 28,
+    "t": "STOS . HERMANOS VICENTE, SABINA Y CRISTETA, MÁRTIRES",
+    "r": "Fiesta"
+   },
+   {
+    "d": 29,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 30,
+    "t": "S. Marcelo, mártir",
+    "r": ""
+   },
+   {
+    "d": 31,
+    "t": "Stos. Claudio, Lupercio y Victorio, mártires",
+    "r": ""
+   }
+  ],
+  "Noviembre": [
+   {
+    "d": 1,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 2,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 3,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 4,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 5,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 6,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 7,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 8,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 9,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 10,
+    "t": "Letanías de la víspera de san Martín, obispo",
+    "r": "Memoria"
+   },
+   {
+    "d": 11,
+    "t": "S. MARTÍN, OBISPO",
+    "r": "Fiesta"
+   },
+   {
+    "d": 12,
+    "t": "S. Emiliano, abad",
+    "r": "Memoria"
+   },
+   {
+    "d": 13,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 14,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 15,
+    "t": "S. EUGENIO, OBISPO DE TOLEDO",
+    "r": "Fiesta"
+   },
+   {
+    "d": 16,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 17,
+    "t": "S. ACISCLO, MÁRTIR",
+    "r": "Fiesta"
+   },
+   {
+    "d": 18,
+    "t": "S. Romano, mártir",
+    "r": "Memoria"
+   },
+   {
+    "d": 19,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 20,
+    "t": "S. Crispín, obispo",
+    "r": "Memoria"
+   },
+   {
+    "d": 21,
+    "t": "S. Longinos, mártir",
+    "r": ""
+   },
+   {
+    "d": 22,
+    "t": "S. Cecilia, virgen y mártir",
+    "r": "Memoria"
+   },
+   {
+    "d": 23,
+    "t": "S. Clemente, papa y mártir",
+    "r": "Memoria"
+   },
+   {
+    "d": 24,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 25,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 26,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 27,
+    "t": "Stos. Facundo y Primitivo, mártires",
+    "r": ""
+   },
+   {
+    "d": 28,
+    "t": "S. Caprasio, obispo y mártir",
+    "r": ""
+   },
+   {
+    "d": 29,
+    "t": "S. Saturnino, obispo y mártir",
+    "r": "Memoria"
+   },
+   {
+    "d": 30,
+    "t": "S. ANDRÉS, APÓSTOL",
+    "r": "Fiesta"
+   }
+  ],
+  "Diciembre": [
+   {
+    "d": 1,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 2,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 3,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 4,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 5,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 6,
+    "t": "Stos. Apolonio y compañeros mártires",
+    "r": ""
+   },
+   {
+    "d": 7,
+    "t": "S. Nicolás, obispo / S. Ambrosio, obispo",
+    "r": ""
+   },
+   {
+    "d": 8,
+    "t": "LA INMACULADA CONCEPCIÓN DE SANTA MARIA VIRGEN",
+    "r": "Solemnidad"
+   },
+   {
+    "d": 9,
+    "t": "STA . LEOCADIA, VIRGEN Y CONFESORA",
+    "r": "Fiesta"
+   },
+   {
+    "d": 10,
+    "t": "STA . EULALIA DE MÉRIDA, VIRGEN Y MÁRTIR",
+    "r": "Fiesta"
+   },
+   {
+    "d": 11,
+    "t": "S. Pauli, confesor",
+    "r": ""
+   },
+   {
+    "d": 12,
+    "t": "Sta. Lucía, virgen y mártir",
+    "r": ""
+   },
+   {
+    "d": 13,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 14,
+    "t": "Stos. Justo y Abundio, mártires",
+    "r": "Memoria"
+   },
+   {
+    "d": 15,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 16,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 17,
+    "t": "Stos. Alejandro y compañeros mártires",
+    "r": ""
+   },
+   {
+    "d": 18,
+    "t": "SANTA MARÍA",
+    "r": "Solemnidad"
+   },
+   {
+    "d": 19,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 20,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 21,
+    "t": "S. TOMÁS, APÓSTOL",
+    "r": ""
+   },
+   {
+    "d": 22,
+    "t": "S. ISIDORO, OBISPO DE SEVILLA",
+    "r": "Solemnidad"
+   },
+   {
+    "d": 23,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 24,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 25,
+    "t": "NATIVIDAD DEL SEÑOR",
+    "r": "Solemnidad"
+   },
+   {
+    "d": 26,
+    "t": "S. ESTEBAN, DIÁCONO Y MÁRTIR",
+    "r": "Fiesta"
+   },
+   {
+    "d": 27,
+    "t": "Sta. Eugenia, virgen y mártir",
+    "r": "Memoria"
+   },
+   {
+    "d": 28,
+    "t": "SANTIAGO HERMANO DEL SEÑOR, APÓSTOL",
+    "r": "Fiesta"
+   },
+   {
+    "d": 29,
+    "t": "S. JUAN, APÓSTOL Y EVANGELISTA",
+    "r": "Fiesta"
+   },
+   {
+    "d": 30,
+    "t": "SANTIAGO HERMANO DE SAN JUAN, APÓSTOL",
+    "r": "Fiesta"
+   },
+   {
+    "d": 31,
+    "t": "Sta. Columba, virgen y mártir",
+    "r": "Memoria"
+   }
+  ]
+ },
+ "english": {
+  "Ianuarius": [
+   {
+    "d": 1,
+    "t": "THE CIRCUMCISION OF THE LORD",
+    "r": "Solemnity"
+   },
+   {
+    "d": 2,
+    "t": "Beginning of the year",
+    "r": "Memorial"
+   },
+   {
+    "d": 3,
+    "t": "ST JOSEPH, SPOUSE OF THE BLESSED VIRGIN MARY",
+    "r": "Solemnity"
+   },
+   {
+    "d": 4,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 5,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 6,
+    "t": "THE MANIFESTATION OF THE LORD",
+    "r": "Solemnity"
+   },
+   {
+    "d": 7,
+    "t": "Ss. Julian and Basilissa, martyrs",
+    "r": "Memorial"
+   },
+   {
+    "d": 8,
+    "t": "THE HOLY INNOCENTS OF BETHLEHEM",
+    "r": "Feast"
+   },
+   {
+    "d": 9,
+    "t": "The Forty Martyrs",
+    "r": "Memorial"
+   },
+   {
+    "d": 10,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 11,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 12,
+    "t": "St Victorian, confessor",
+    "r": ""
+   },
+   {
+    "d": 13,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 14,
+    "t": "ST JULIAN, BISHOP OF TOLEDO",
+    "r": "Feast"
+   },
+   {
+    "d": 15,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 16,
+    "t": "St Marcellus, pope and martyr / St Quiricus, bishop",
+    "r": ""
+   },
+   {
+    "d": 17,
+    "t": "St Antony, anchorite",
+    "r": ""
+   },
+   {
+    "d": 18,
+    "t": "St Sulpicius, bishop",
+    "r": ""
+   },
+   {
+    "d": 19,
+    "t": "St Sebastian, martyr",
+    "r": "Memorial"
+   },
+   {
+    "d": 20,
+    "t": "St Agnes, virgin and martyr",
+    "r": "Memorial"
+   },
+   {
+    "d": 21,
+    "t": "SS. FRUCTUOSUS, AUGUR AND EULOGIUS, MARTYRS",
+    "r": "Feast"
+   },
+   {
+    "d": 22,
+    "t": "ST VINCENT, DEACON AND MARTYR",
+    "r": "Feast"
+   },
+   {
+    "d": 23,
+    "t": "ST ILDEFONSUS, BISHOP OF TOLEDO",
+    "r": "Solemnity"
+   },
+   {
+    "d": 24,
+    "t": "Ss. Babylas and the three boys, martyrs",
+    "r": "Memorial"
+   },
+   {
+    "d": 25,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 26,
+    "t": "St Paula, hermit",
+    "r": ""
+   },
+   {
+    "d": 27,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 28,
+    "t": "St Thyrsus, martyr",
+    "r": "Memorial"
+   },
+   {
+    "d": 29,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 30,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 31,
+    "t": "",
+    "r": ""
+   }
+  ],
+  "Februarius": [
+   {
+    "d": 1,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 2,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 3,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 4,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 5,
+    "t": "St Agatha, virgin and martyr",
+    "r": "Memorial"
+   },
+   {
+    "d": 6,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 7,
+    "t": "St Dorothy, virgin and martyr",
+    "r": "Memorial"
+   },
+   {
+    "d": 8,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 9,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 10,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 11,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 12,
+    "t": "ST EULALIA, VIRGIN AND MARTYR, OF BARCELONA",
+    "r": "Feast"
+   },
+   {
+    "d": 13,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 14,
+    "t": "St Valentine, priest and martyr",
+    "r": ""
+   },
+   {
+    "d": 15,
+    "t": "St Onesimus, disciple of St Paul",
+    "r": ""
+   },
+   {
+    "d": 16,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 17,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 18,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 19,
+    "t": "St Panteleon, martyr",
+    "r": ""
+   },
+   {
+    "d": 20,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 21,
+    "t": "St Hilary, bishop",
+    "r": ""
+   },
+   {
+    "d": 22,
+    "t": "THE CHAIR OF ST PETER, APOSTLE",
+    "r": "Feast"
+   },
+   {
+    "d": 23,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 24,
+    "t": "ST MATTHIAS, APOSTLE",
+    "r": "Feast"
+   },
+   {
+    "d": 25,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 26,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 27,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 28,
+    "t": "",
+    "r": ""
+   }
+  ],
+  "Martius": [
+   {
+    "d": 1,
+    "t": "St Nicephorus, martyr",
+    "r": ""
+   },
+   {
+    "d": 2,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 3,
+    "t": "Ss. Hemeterius and Celedonius, martyrs",
+    "r": "Memorial"
+   },
+   {
+    "d": 4,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 5,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 6,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 7,
+    "t": "Ss. Perpetua and Felicity, martyrs",
+    "r": ""
+   },
+   {
+    "d": 8,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 9,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 10,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 11,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 12,
+    "t": "St Gregory, pope",
+    "r": ""
+   },
+   {
+    "d": 13,
+    "t": "ST LEANDER, BISHOP OF SEVILLE",
+    "r": "Feast"
+   },
+   {
+    "d": 14,
+    "t": "Ss. Roderick and Solomon, martyrs",
+    "r": ""
+   },
+   {
+    "d": 15,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 16,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 17,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 18,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 19,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 20,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 21,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 22,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 23,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 24,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 25,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 26,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 27,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 28,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 29,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 30,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 31,
+    "t": "",
+    "r": ""
+   }
+  ],
+  "Aprilis": [
+   {
+    "d": 1,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 2,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 3,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 4,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 5,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 6,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 7,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 8,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 9,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 10,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 11,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 12,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 13,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 14,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 15,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 16,
+    "t": "St Engratia and the eighteen martyrs of Zaragoza",
+    "r": "Memorial"
+   },
+   {
+    "d": 17,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 18,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 19,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 20,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 21,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 22,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 23,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 24,
+    "t": "St Gregory, bishop / St George, martyr",
+    "r": ""
+   },
+   {
+    "d": 25,
+    "t": "ST MARK, EVANGELIST",
+    "r": "Feast"
+   },
+   {
+    "d": 26,
+    "t": "St Timothy, disciple of St Paul",
+    "r": ""
+   },
+   {
+    "d": 27,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 28,
+    "t": "St Prudentius, bishop and martyr",
+    "r": ""
+   },
+   {
+    "d": 29,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 30,
+    "t": "",
+    "r": ""
+   }
+  ],
+  "Maius": [
+   {
+    "d": 1,
+    "t": "SS. TORQUATUS AND HIS COMPANIONS, BISHOPS AND MARTYRS",
+    "r": "Feast"
+   },
+   {
+    "d": 2,
+    "t": "St Felix, deacon and martyr",
+    "r": "Memorial"
+   },
+   {
+    "d": 3,
+    "t": "THE FINDING OF THE HOLY CROSS",
+    "r": "Feast"
+   },
+   {
+    "d": 4,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 5,
+    "t": "ST PHILIP, APOSTLE",
+    "r": "Feast"
+   },
+   {
+    "d": 6,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 7,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 8,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 9,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 10,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 11,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 12,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 13,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 14,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 15,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 16,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 17,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 18,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 19,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 20,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 21,
+    "t": "St Manius, martyr",
+    "r": ""
+   },
+   {
+    "d": 22,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 23,
+    "t": "St Desiderius, bishop and martyr",
+    "r": ""
+   },
+   {
+    "d": 24,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 25,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 26,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 27,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 28,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 29,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 30,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 31,
+    "t": "",
+    "r": ""
+   }
+  ],
+  "Iunius": [
+   {
+    "d": 1,
+    "t": "St Eulogius, priest, and Leocricia, virgin and martyr",
+    "r": ""
+   },
+   {
+    "d": 2,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 3,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 4,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 5,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 6,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 7,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 8,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 9,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 10,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 11,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 12,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 13,
+    "t": "Ss. Quiricus and Julitta, martyrs",
+    "r": ""
+   },
+   {
+    "d": 14,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 15,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 16,
+    "t": "Ss. Hadrian, Natalia and companions, martyrs",
+    "r": "Memorial"
+   },
+   {
+    "d": 17,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 18,
+    "t": "Ss. Cyriacus and Paula, martyrs",
+    "r": "Memorial"
+   },
+   {
+    "d": 19,
+    "t": "Ss. Gervasius and Protasius, martyrs",
+    "r": "Memorial"
+   },
+   {
+    "d": 20,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 21,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 22,
+    "t": "St Paulinus of Nola, bishop",
+    "r": ""
+   },
+   {
+    "d": 23,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 24,
+    "t": "THE NATIVITY OF ST JOHN THE BAPTIST",
+    "r": "Solemnity"
+   },
+   {
+    "d": 25,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 26,
+    "t": "St Pelagius, martyr",
+    "r": "Memorial"
+   },
+   {
+    "d": 27,
+    "t": "St Zoilus, martyr",
+    "r": "Memorial"
+   },
+   {
+    "d": 28,
+    "t": "St Juliana, virgin and martyr",
+    "r": ""
+   },
+   {
+    "d": 29,
+    "t": "SS. PETER AND PAUL, APOSTLES",
+    "r": "Solemnity"
+   },
+   {
+    "d": 30,
+    "t": "",
+    "r": ""
+   }
+  ],
+  "Iulius": [
+   {
+    "d": 1,
+    "t": "SS. SIMON AND JUDE, APOSTLES",
+    "r": "Feast"
+   },
+   {
+    "d": 2,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 3,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 4,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 5,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 6,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 7,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 8,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 9,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 10,
+    "t": "St Christopher, martyr",
+    "r": "Memorial"
+   },
+   {
+    "d": 11,
+    "t": "St Benedict, abbot",
+    "r": ""
+   },
+   {
+    "d": 12,
+    "t": "St Martina, virgin and martyr",
+    "r": "Memorial"
+   },
+   {
+    "d": 13,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 14,
+    "t": "St Theodore, martyr",
+    "r": ""
+   },
+   {
+    "d": 15,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 16,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 17,
+    "t": "SS. JUSTA AND RUFINA, VIRGINS AND MARTYRS",
+    "r": "Feast"
+   },
+   {
+    "d": 18,
+    "t": "St Marina, virgin and martyr",
+    "r": "Memorial"
+   },
+   {
+    "d": 19,
+    "t": "St Speratus and companions, martyrs",
+    "r": "Memorial"
+   },
+   {
+    "d": 20,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 21,
+    "t": "St Victor, martyr",
+    "r": ""
+   },
+   {
+    "d": 22,
+    "t": "St Mary Magdalene, confessor",
+    "r": "Memorial"
+   },
+   {
+    "d": 23,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 24,
+    "t": "ST BARTHOLOMEW, APOSTLE",
+    "r": "Feast"
+   },
+   {
+    "d": 25,
+    "t": "St Cucuphas, martyr",
+    "r": "Memorial"
+   },
+   {
+    "d": 26,
+    "t": "St Christina, virgin and martyr",
+    "r": "Memorial"
+   },
+   {
+    "d": 27,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 28,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 29,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 30,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 31,
+    "t": "",
+    "r": ""
+   }
+  ],
+  "Augustus": [
+   {
+    "d": 1,
+    "t": "St Felix of Girona, martyr / or St Felix and the Maccabees, martyrs",
+    "r": "Memorial"
+   },
+   {
+    "d": 2,
+    "t": "Ss. Centolla and Helen, virgins and martyrs",
+    "r": ""
+   },
+   {
+    "d": 3,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 4,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 5,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 6,
+    "t": "SS. JUSTUS AND PASTOR, MARTYRS",
+    "r": "Feast"
+   },
+   {
+    "d": 7,
+    "t": "St Mamas, martyr",
+    "r": "Memorial"
+   },
+   {
+    "d": 8,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 9,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 10,
+    "t": "Ss. Sixtus and Laurence, martyrs",
+    "r": "Memorial"
+   },
+   {
+    "d": 11,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 12,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 13,
+    "t": "St Hippolytus, martyr",
+    "r": "Memorial"
+   },
+   {
+    "d": 14,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 15,
+    "t": "THE ASSUMPTION OF THE BLESSED VIRGIN MARY",
+    "r": "Solemnity"
+   },
+   {
+    "d": 16,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 17,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 18,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 19,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 20,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 21,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 22,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 23,
+    "t": "St Claudius and companions, martyrs",
+    "r": ""
+   },
+   {
+    "d": 24,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 25,
+    "t": "St Genesius, martyr",
+    "r": "Memorial"
+   },
+   {
+    "d": 26,
+    "t": "St Gerontius, bishop",
+    "r": "Memorial"
+   },
+   {
+    "d": 27,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 28,
+    "t": "St Augustine, bishop",
+    "r": "Memorial"
+   },
+   {
+    "d": 29,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 30,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 31,
+    "t": "",
+    "r": ""
+   }
+  ],
+  "September": [
+   {
+    "d": 1,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 2,
+    "t": "St Antoninus, martyr",
+    "r": ""
+   },
+   {
+    "d": 3,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 4,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 5,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 6,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 7,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 8,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 9,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 10,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 11,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 12,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 13,
+    "t": "Litanies before the day of St Cyprian, bishop",
+    "r": "Memorial"
+   },
+   {
+    "d": 14,
+    "t": "ST CYPRIAN, BISHOP",
+    "r": "Feast"
+   },
+   {
+    "d": 15,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 16,
+    "t": "St Euphemia, virgin and martyr",
+    "r": "Memorial"
+   },
+   {
+    "d": 17,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 18,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 19,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 20,
+    "t": "St Candida, virgin and martyr",
+    "r": "Memorial"
+   },
+   {
+    "d": 21,
+    "t": "ST MATTHEW, APOSTLE",
+    "r": "Feast"
+   },
+   {
+    "d": 22,
+    "t": "St Maurice and companions, martyrs",
+    "r": ""
+   },
+   {
+    "d": 23,
+    "t": "St Thecla, virgin and martyr",
+    "r": ""
+   },
+   {
+    "d": 24,
+    "t": "Beheading of St John, martyr",
+    "r": "Memorial"
+   },
+   {
+    "d": 25,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 26,
+    "t": "St Eusebius, bishop",
+    "r": ""
+   },
+   {
+    "d": 27,
+    "t": "Ss. Adulph and John, martyrs",
+    "r": ""
+   },
+   {
+    "d": 28,
+    "t": "St Michael, archangel",
+    "r": "Memorial"
+   },
+   {
+    "d": 29,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 30,
+    "t": "St Jerome, priest",
+    "r": "Memorial"
+   }
+  ],
+  "October": [
+   {
+    "d": 1,
+    "t": "Ss. Verissimus, Maxima and Julia, martyrs",
+    "r": "Memorial"
+   },
+   {
+    "d": 2,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 3,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 4,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 5,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 6,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 7,
+    "t": "Ss. Sergius and Bacchus, martyrs",
+    "r": ""
+   },
+   {
+    "d": 8,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 9,
+    "t": "St Denis and companions, martyrs",
+    "r": ""
+   },
+   {
+    "d": 10,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 11,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 12,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 13,
+    "t": "Ss. Faustus, Januarius and Martialis, martyrs",
+    "r": "Memorial"
+   },
+   {
+    "d": 14,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 15,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 16,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 17,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 18,
+    "t": "ST LUKE, EVANGELIST",
+    "r": "Feast"
+   },
+   {
+    "d": 19,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 20,
+    "t": "St Irene, virgin and martyr",
+    "r": ""
+   },
+   {
+    "d": 21,
+    "t": "Ss. Nunilo and Alodia, virgins and martyrs",
+    "r": ""
+   },
+   {
+    "d": 22,
+    "t": "Ss. Cosmas and Damian, martyrs",
+    "r": "Memorial"
+   },
+   {
+    "d": 23,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 24,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 25,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 26,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 27,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 28,
+    "t": "THE BROTHERS SS. VINCENT, SABINA AND CRESSENTIA, MARTYRS",
+    "r": "Feast"
+   },
+   {
+    "d": 29,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 30,
+    "t": "St Marcellus, martyr",
+    "r": ""
+   },
+   {
+    "d": 31,
+    "t": "Ss. Claudius, Lupercus and Victoricus, martyrs",
+    "r": ""
+   }
+  ],
+  "November": [
+   {
+    "d": 1,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 2,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 3,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 4,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 5,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 6,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 7,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 8,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 9,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 10,
+    "t": "Litanies before the day of St Martin, bishop",
+    "r": "Memorial"
+   },
+   {
+    "d": 11,
+    "t": "ST MARTIN, BISHOP",
+    "r": "Feast"
+   },
+   {
+    "d": 12,
+    "t": "St Aemilian, abbot",
+    "r": "Memorial"
+   },
+   {
+    "d": 13,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 14,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 15,
+    "t": "ST EUGENIUS, BISHOP OF TOLEDO",
+    "r": "Feast"
+   },
+   {
+    "d": 16,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 17,
+    "t": "ST ACISCLUS, MARTYR",
+    "r": "Feast"
+   },
+   {
+    "d": 18,
+    "t": "St Romanus, martyr",
+    "r": "Memorial"
+   },
+   {
+    "d": 19,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 20,
+    "t": "St Crispinus, bishop",
+    "r": "Memorial"
+   },
+   {
+    "d": 21,
+    "t": "St Longinus, martyr",
+    "r": ""
+   },
+   {
+    "d": 22,
+    "t": "St Cecilia, virgin and martyr",
+    "r": "Memorial"
+   },
+   {
+    "d": 23,
+    "t": "St Clement, pope and martyr",
+    "r": "Memorial"
+   },
+   {
+    "d": 24,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 25,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 26,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 27,
+    "t": "Ss. Facundus and Primitivus, martyrs",
+    "r": ""
+   },
+   {
+    "d": 28,
+    "t": "St Caprasius, bishop and martyr",
+    "r": ""
+   },
+   {
+    "d": 29,
+    "t": "St Saturninus, bishop and martyr",
+    "r": "Memorial"
+   },
+   {
+    "d": 30,
+    "t": "ST ANDREW, APOSTLE",
+    "r": "Feast"
+   }
+  ],
+  "December": [
+   {
+    "d": 1,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 2,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 3,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 4,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 5,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 6,
+    "t": "SS. Apollonius and his companions, martyrs",
+    "r": ""
+   },
+   {
+    "d": 7,
+    "t": "St Nicholas, bishop / St Ambrose, bishop",
+    "r": ""
+   },
+   {
+    "d": 8,
+    "t": "THE CONCEPTION OF THE BLESSED VIRGIN MARY",
+    "r": "Solemnity"
+   },
+   {
+    "d": 9,
+    "t": "ST LEOCADIA, VIRGIN AND CONFESSOR",
+    "r": "Feast"
+   },
+   {
+    "d": 10,
+    "t": "ST EULALIA OF MÉRIDA, VIRGIN AND MARTYR",
+    "r": "Feast"
+   },
+   {
+    "d": 11,
+    "t": "St Paul, confessor",
+    "r": ""
+   },
+   {
+    "d": 12,
+    "t": "St Lucy, virgin and martyr",
+    "r": ""
+   },
+   {
+    "d": 13,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 14,
+    "t": "Ss. Justus and Abundius, martyrs",
+    "r": "Memorial"
+   },
+   {
+    "d": 15,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 16,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 17,
+    "t": "St Alexander and his companions, martyrs",
+    "r": ""
+   },
+   {
+    "d": 18,
+    "t": "SAINT MARY",
+    "r": "Solemnity"
+   },
+   {
+    "d": 19,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 20,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 21,
+    "t": "ST THOMAS, APOSTLE",
+    "r": ""
+   },
+   {
+    "d": 22,
+    "t": "ST ISIDORE, BISHOP OF SEVILLE",
+    "r": "Solemnity"
+   },
+   {
+    "d": 23,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 24,
+    "t": "",
+    "r": ""
+   },
+   {
+    "d": 25,
+    "t": "THE NATIVITY OF THE LORD",
+    "r": "Solemnity"
+   },
+   {
+    "d": 26,
+    "t": "ST STEPHEN, DEACON AND MARTYR",
+    "r": "Feast"
+   },
+   {
+    "d": 27,
+    "t": "St Eugenia, virgin and martyr",
+    "r": "Memorial"
+   },
+   {
+    "d": 28,
+    "t": "ST JAMES THE BROTHER OF THE LORD, APOSTLE",
+    "r": "Feast"
+   },
+   {
+    "d": 29,
+    "t": "ST JOHN, APOSTLE AND EVANGELIST",
+    "r": "Feast"
+   },
+   {
+    "d": 30,
+    "t": "ST JAMES THE BROTHER OF ST JOHN, APOSTLE",
+    "r": "Feast"
+   },
+   {
+    "d": 31,
+    "t": "St Columba, virgin and martyr",
+    "r": "Memorial"
+   }
+  ]
+ }
+}

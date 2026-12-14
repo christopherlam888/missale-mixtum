@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>General Calendar — Missale Mixtum</title>
+<meta name="description" content="The general calendar of the Hispano-Mozarabic rite, month by month, with Latin names and an English or Spanish rendering beside them.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./assets/css/site.css">
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem("mm-theme") || "auto";
+    var dark = t === "dark" || (t === "auto" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+    document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+  } catch (e) {}
+})();
+</script>
+</head>
+<body data-page="calendar">
+<div class="wrap">
+
+<header class="page-head">
+  <h1>General Calendar</h1>
+  <p class="lede">Calendarium generale of the rite: the fixed feasts of the sanctorale, kept on their calendar days, with each entry given in Latin and in the translation of your choice. 138 of the year's 365 days carry a saint or a mystery.</p>
+  <hr class="rule">
+</header>
+
+<div class="pair-controls">
+  <span class="footnote">Language:</span>
+  <div class="seg" role="group" aria-label="Language">
+    <button type="button" data-pair="en" id="pairEn">English</button>
+    <button type="button" data-pair="es" id="pairEs">Español</button>
+    <button type="button" data-pair="lat" id="pairLat">Latin only</button>
+  </div>
+  <span class="footnote">Days with no entry are blank in the missal's calendar.</span>
+</div>
+
+<nav class="month-tabs" id="monthTabs" aria-label="Months"></nav>
+
+<div class="cal-table-wrap">
+  <table class="cal" id="calTable">
+    <thead>
+      <tr><th>Day</th><th>Latin</th><th id="colSide">English</th><th>Rank</th></tr>
+    </thead>
+    <tbody id="calBody"></tbody>
+  </table>
+</div>
+
+<hr class="hairline">
+
+<section>
+  <h2>Ranks and the Mozarabic year</h2>
+  <p>The calendar knows three ranks: <em>sollemnitas</em> for the greatest days, <em>festivitas</em> for feasts, and <em>memoria</em> for memorials. Entries in capitals in the Latin are the rite's own capitals: saints of Spain above all, from the Holy Innocents of 8 January (kept twice a year, at Bethlehem's date in December and again with the Spanish martyrs' calendar in January) to St Leocadia of Toledo on 9 December, whose basilica Cisneros rebuilt for the Mozarabic congregation.</p>
+  <p>The movable cycle, Advent through Pentecost and the Sundays after, is not on this page. Its propers fill the missal's <em>Proprium de Tempore</em>, and the Proper's calendar references point into that book. What stands here are the fixed commemorations, which the rite keeps distinct from the temporal cycle so that no saint displaces a Sunday of Lent or Eastertide.</p>
+</section>
+
+</div>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Calendar text: <em>Calendarium Hispano-Mozarabicum Generale</em> via <a href="https://www.mercaba.org/LITURGIA/Mozarabe/calendarium_latin1.htm">mercaba.org</a>. English renderings of the Latin entries prepared for this site.</p>
+  </div>
+</footer>
+
+<script src="./assets/js/data.js"></script>
+<script src="./assets/js/site.js"></script>
+<script>
+(function () {
+  "use strict";
+  var CAL = window.DATA.calendar;
+  var MONTHS = CAL.months;
+
+  var params = new URLSearchParams(window.location.search);
+  var langParam = params.get("lang");
+  var monthParam = params.get("m");
+
+  var pair;
+  try { pair = langParam || localStorage.getItem("mm-lang") || "en"; }
+  catch (e) { pair = "en"; }
+
+  function langKey() { return pair === "es" ? "castellano" : "english"; }
+  function sideName() { return pair === "es" ? "Español" : "English"; }
+
+  var curMonth = MONTHS.some(function (m) { return m.id === monthParam; }) ? monthParam : MONTHS[0].id;
+
+  var tabs = document.getElementById("monthTabs");
+  MONTHS.forEach(function (m) {
+    var b = document.createElement("button");
+    b.type = "button";
+    b.textContent = m.names[pair === "es" ? "spanish" : "english"];
+    b.setAttribute("data-month", m.id);
+    if (m.id === curMonth) b.classList.add("active");
+    b.addEventListener("click", function () {
+      tabs.querySelectorAll("button").forEach(function (x) { x.classList.remove("active"); });
+      b.classList.add("active");
+      curMonth = m.id;
+      render();
+    });
+    tabs.appendChild(b);
+  });
+
+  ["pairEn", "pairEs", "pairLat"].forEach(function (id) {
+    var btn = document.getElementById(id);
+    if ((id === "pairEn" && pair === "en") || (id === "pairEs" && pair === "es") ||
+        (id === "pairLat" && pair === "lat")) btn.setAttribute("aria-pressed", "true");
+    btn.addEventListener("click", function () {
+      var v = id === "pairEn" ? "en" : id === "pairEs" ? "es" : "lat";
+      try { localStorage.setItem("mm-lang", v === "lat" ? "en" : v); } catch (e) {}
+      pair = v;
+      document.querySelectorAll(".seg [aria-pressed]").forEach(function (x) { x.removeAttribute("aria-pressed"); });
+      btn.setAttribute("aria-pressed", "true");
+      render();
+    });
+  });
+
+  function render() {
+    var meta = MONTHS.filter(function (m) { return m.id === curMonth; })[0];
+    /* castellano months use Spanish keys; latin/english use the Latin month id */
+    var key = langKey() === "castellano" ? meta.names.spanish : curMonth;
+    var entries = CAL[langKey()][key];
+    var latEntries = CAL.latin[curMonth];
+
+    document.getElementById("colSide").textContent = sideName();
+    var months = { en: 0, es: 0, lat: 1 }; // placeholder, unused
+
+    var body = document.getElementById("calBody");
+    var html = "";
+    entries.forEach(function (e, i) {
+      var lat = latEntries[i] || { t: "", r: "" };
+      var rankClass = e.r ? "rank-" + e.r : "";
+      var empty = !e.t;
+      html += '<tr class="' + (empty ? "empty" : "") + '">' +
+        '<td class="day">' + e.d + "</td>" +
+        '<td class="lat">' + window.mm.esc(lat.t || "—") + "</td>" +
+        '<td class="side">' + (pair === "lat" ? "" : window.mm.esc(e.t || "—")) + "</td>" +
+        '<td class="rank ' + rankClass + '">' + window.mm.esc(e.r || "") + "</td>" +
+        "</tr>";
+    });
+    body.innerHTML = html;
+
+    var head = document.querySelector(".page-head h1");
+    head.textContent = meta.names[pair === "es" ? "spanish" : "english"] + " — " + sideName();
+    if (pair === "lat") head.textContent = meta.names.latin;
+
+    tabs.querySelectorAll("button").forEach(function (b) {
+      var m = MONTHS.filter(function (x) { return x.id === b.getAttribute("data-month"); })[0];
+      b.textContent = m.names[pair === "es" ? "spanish" : "english"];
+    });
+  }
+
+  render();
+  window.mm.renderChrome();
+})();
+</script>
+</body>
+</html>

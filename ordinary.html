@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Ordinary of the Mass — Missale Mixtum</title>
+<meta name="description" content="The Ordinary of the Mass of the Hispano-Mozarabic rite in Latin with English or Spanish beside it.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./assets/css/site.css">
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem("mm-theme") || "auto";
+    var dark = t === "dark" || (t === "auto" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+    document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+  } catch (e) {}
+})();
+</script>
+</head>
+<body data-page="ordinary">
+<div class="wrap">
+
+<header class="page-head">
+  <h1>The Ordinary of the Mass</h1>
+  <p class="lede">Ordo Missae of the Hispano-Mozarabic rite, 1991 typical text: forty-seven numbered items in eight parts, Latin always on the left, a translation always on the right.</p>
+  <hr class="rule">
+</header>
+
+<nav class="ord-nav" id="ordNav" aria-label="Parts of the Mass"></nav>
+
+<div class="pair-controls">
+  <span class="footnote">Right-hand column:</span>
+  <div class="seg" role="group" aria-label="Translation language">
+    <button type="button" data-pair="en" id="pairEn">English</button>
+    <button type="button" data-pair="es" id="pairEs">Español</button>
+  </div>
+  <span class="footnote" id="pairHint"></span>
+</div>
+
+<div class="reader" id="reader"></div>
+
+<hr class="hairline">
+
+<section>
+  <h2>Notes on the text</h2>
+  <p>Rubrics describe what the priest, deacon, choir and people do; they are printed in the smaller indented type. Lines in small capitals are sung titles of variable pieces: the <em>Prælegendum</em>, <em>Illatio</em>, <em>Sacrificium</em> and the rest, whose proper texts for each day stand in the missal's Proper, not here. Where the Proper supplies an alternative (for instance the nine alternate <em>Completuriæ</em> prayers at the end), the Ordinary prints them all, and the choice belongs to the celebrant.</p>
+  <p>A few habits of the rite stand out against its Roman counterpart. The fraction follows the creed, not the Our Father; the sign of peace comes before the Eucharistic prayer; the priest's private prayers are few; and each great prayer ends with one of the rite's short doxologies, of which <em>Per misericordiam ipsius Dei nostri, qui est benedictus et vivit et omnia regit in sæcula sæculorum</em> is the one you will meet most often.</p>
+</section>
+
+</div>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Text: <em>Misal Hispano-Mozárabe</em> (1991) via <a href="https://www.mercaba.org/LITURGIA/Mozarabe/ordinario_latin.htm">mercaba.org</a>. English translation prepared for this site and offered for reference.</p>
+  </div>
+</footer>
+
+<script src="./assets/js/data.js"></script>
+<script src="./assets/js/site.js"></script>
+<script>
+(function () {
+  "use strict";
+  var SECTIONS = window.DATA.ordinary.sections;
+  var ORD = window.DATA.ordinary;
+  var pair = window.mm.getPair();
+  var sideLang = pair === "en" ? "english" : "castellano";
+  var sideName = pair === "en" ? "English" : "Español";
+
+  var nav = document.getElementById("ordNav");
+  SECTIONS.forEach(function (s, i) {
+    var b = document.createElement("button");
+    b.type = "button";
+    b.textContent = s.names[pair === "en" ? "english" : "spanish"];
+    b.setAttribute("data-sec", s.id);
+    if (i === 0) b.classList.add("active");
+    b.addEventListener("click", function () {
+      nav.querySelectorAll("button").forEach(function (x) { x.classList.remove("active"); });
+      b.classList.add("active");
+      show(s.id);
+    });
+    nav.appendChild(b);
+  });
+
+  document.getElementById(pair === "en" ? "pairEn" : "pairEs").setAttribute("aria-pressed", "true");
+  document.getElementById("pairHint").textContent = "Latin stays on the left · " + sideName + " on the right";
+  document.getElementById("pairEn").addEventListener("click", function () { window.mm.setPair("en"); });
+  document.getElementById("pairEs").addEventListener("click", function () { window.mm.setPair("es"); });
+
+  function splitBlocks(text) {
+    /* numbered items "N." at line start; returns [{num, text}] */
+    var m = text.trim().match(/^(\d{1,2})\.\s*\n?/);
+    if (!m) return [{ num: null, text: text }];
+    var first = m[1];
+    var rest = text.trim().slice(m[0].length);
+    var parts = rest.split(/\n(\d{1,2})\.\n/);
+    var blocks = [{ num: first, text: parts[0] }];
+    for (var i = 1; i < parts.length - 1; i += 2) {
+      blocks.push({ num: parts[i], text: parts[i + 1] });
+    }
+    return blocks;
+  }
+
+  function renderSide(langKey, secText, secName) {
+    var blocks = splitBlocks(secText);
+    var html = '<div class="reader-side"><div class="side-head">' + window.mm.esc(secName) + "</div>";
+    blocks.forEach(function (b) {
+      html += '<div class="block">';
+      if (b.num) html += '<span class="num">' + b.num + "</span>";
+      html += '<div class="lines">' + window.mm.renderOrdinaryBlock(b.text) + "</div></div>";
+    });
+    return html + "</div>";
+  }
+
+  function show(secId) {
+    var meta = null;
+    SECTIONS.forEach(function (s) { if (s.id === secId) meta = s; });
+    var latKey = meta.id;
+    var reader = document.getElementById("reader");
+    var latName = meta.names.latin;
+    var sideName2 = pair === "en" ? meta.names.english : meta.names.spanish;
+    reader.innerHTML =
+      renderSide("latin", ORD.latin[latKey], latName) +
+      renderSide(sideLang, ORD[sideLang][latKey], sideName2);
+    reader.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  show(SECTIONS[0].id);
+  window.mm.renderChrome();
+})();
+</script>
+</body>
+</html>

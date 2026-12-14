@@ -1,0 +1,26 @@
+services:
+  # Static site for the Missale Mixtum project on Render.com.
+  # Deploy: New -> Static Site -> point at this repository -> build command none,
+  # publish directory "." (or "site/" if the repo root holds other files).
+  - type: web
+    name: missale-mixtum
+    runtime: static
+    buildCommand: echo "no build step needed"
+    staticSite:
+      buildFilter:
+        paths:
+          - "**/*"
+      headers:
+        # never cache HTML so edits show on first reload
+        - path: "/*.html"
+          name: Cache-Control
+          value: "public, max-age=0, must-revalidate"
+        - path: "/assets/**"
+          name: Cache-Control
+          value: "public, max-age=86400"
+        - path: "/assets/js/data.js"
+          name: Cache-Control
+          value: "public, max-age=3600"
+        - path: "/*.html"
+          name: X-Content-Type-Options
+          value: "nosniff"

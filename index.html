@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Missale Mixtum — the Mozarabic rite</title>
+<meta name="description" content="The Ordinary of the Mass and the general calendar of the Hispano-Mozarabic (Visigothic) rite, in Latin with English or Spanish side by side.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./assets/css/site.css">
+<script>
+/* apply stored theme before paint to avoid a flash */
+(function () {
+  try {
+    var t = localStorage.getItem("mm-theme") || "auto";
+    var dark = t === "dark" || (t === "auto" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+    document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+  } catch (e) {}
+})();
+</script>
+</head>
+<body data-page="home">
+<div class="wrap">
+
+<section class="hero">
+  <div class="hero-inner">
+    <p class="kicker">Ritus Hispano-Mozarabicus</p>
+    <h1>The Mozarabic Mass, in Latin with a translation beside it</h1>
+    <p class="lede">The Hispano-Mozarabic rite is the old liturgy of Spain: prayed in Toledo since the Visigothic councils, carried through the centuries under Arab rule, restored by Cardinal Cisneros in 1500, and revised on Vatican II's authority in 1991. This site gives you its Ordinary of the Mass and general calendar, set for side-by-side reading.</p>
+    <div class="hero-actions">
+      <a class="btn" href="./ordinary.html">Read the Ordinary</a>
+      <a class="btn ghost" href="./calendar.html">Browse the calendar</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>What is here</h2>
+  <p>The site holds two books of the rite, both taken from the texts published at mercaba.org. The <a href="./ordinary.html">Ordinary</a> runs from the entrance chant to the dismissal, all forty-seven numbered items of the 1991 <em>Ordo Missae</em>, with the variable prayers marked where the Proper of the day supplies its own text. The <a href="./calendar.html">calendar</a> is the general calendar of the rite, 365 days with ranks. Latin sits on the left of every spread; the right column is English or Spanish, your choice, remembered between visits.</p>
+
+  <div class="card-grid">
+    <a class="card card-link" href="./ordinary.html">
+      <h3>Ordinary of the Mass</h3>
+      <p class="latin-tag">Ordo Missæ</p>
+      <p>All eight parts: initial rites through the conclusion, with rubrics and the people's responses.</p>
+    </a>
+    <a class="card card-link" href="./calendar.html">
+      <h3>General calendar</h3>
+      <p class="latin-tag">Calendarium generale</p>
+      <p>Each month, each day: solemnities, feasts and memorials of the saints of Spain.</p>
+    </a>
+    <a class="card card-link" href="./chant.html">
+      <h3>The chant</h3>
+      <p class="latin-tag">Cantus Mozarabe</p>
+      <p>What is known of the rite's neumed chant, its manuscripts and its standing puzzle.</p>
+    </a>
+    <a class="card card-link" href="./about.html">
+      <h3>About the rite</h3>
+      <p class="latin-tag">De rito</p>
+      <p>Its history in brief: from the fourth century to the Capilla Mozárabe today.</p>
+    </a>
+  </div>
+</section>
+
+<hr class="hairline">
+
+<section>
+  <h2>How to read the spread</h2>
+  <p>Two controls sit at the top right of every page. The sun-moon button cycles the theme: auto, dark, then light, and auto follows your system's setting. The second button flips the right-hand column between English and Spanish; the Latin never moves. Both preferences persist in your browser's local storage.</p>
+  <p>The typography follows the books themselves. Rubrics (the stage directions of the liturgy) sit in a smaller type with a rule at the left; sung titles like <span class="ordtitle" style="display:inline">Illatio</span> appear in small capitals with letterspacing; responses of the people (<span class="resp" style="display:inline">R/. Amen</span>) and verses (<span class="versic" style="display:inline">V/.</span>) carry their own marks. What you see is the 1991 typical text as published, lightly re-set for the screen.</p>
+</section>
+
+</div>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-cols">
+      <div>
+        <h4>Sources</h4>
+        <p>Latin and Spanish texts: <em>Misal Hispano-Mozárabe</em> (Hispaniae Diocesium / Conferencia Episcopal Española, 1991), as digitised at <a href="https://www.mercaba.org/LITURGIA/Mozarabe/cartel_rito_hispanomozarabe.htm">mercaba.org</a>. English translation prepared for this site.</p>
+      </div>
+      <div>
+        <h4>Nota bene</h4>
+        <p>This is a reading edition, not a liturgical book. For celebration, use the printed missal of the rite. English is a work of reference, not an official translation.</p>
+      </div>
+      <div>
+        <h4>Colophon</h4>
+        <p>Static site, no tracking, no cookies sent to any server. Set in Cormorant Garamond and EB Garamond. Works offline once loaded.</p>
+      </div>
+    </div>
+    <p class="footer-note">Missale Mixtum · a companion to the Mozarabic rite · Advent 2026</p>
+  </div>
+</footer>
+
+<script src="./assets/js/site.js"></script>
+<script>window.mm.renderChrome();</script>
+</body>
+</html>
