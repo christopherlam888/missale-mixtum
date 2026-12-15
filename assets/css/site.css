@@ -398,15 +398,25 @@ a.card-link:hover h3 { color: var(--gold); }
 }
 
 @media (max-width: 760px) {
-  .pair-head { flex-direction: column; gap: 0.15rem; }
+  /* columns stay side by side, so the two column names stay left/right
+     over them, in the same smaller sizes as the cells below */
+  .pair-head { flex-direction: row; gap: 0.5rem; padding: 0.6rem 0.72rem; }
+  .pair-head span { font-size: 0.95rem; }
+  .pair-head .pair-head-side { font-size: 0.85rem; }
 }
 
 .reader-side { padding: 1.3rem 1.35rem 1.6rem; }
 
 .reader-side + .reader-side { border-left: 1px solid var(--line); background: color-mix(in srgb, var(--card) 96%, var(--bg-soft)); }
 
-@media (max-width: 760px) {
+@media (max-width: 900px) {
+  /* below 900px the reader shows one numbered item per band; the Latin and
+     vernacular columns stay side by side inside it (desktop keeps two
+     numbered items abreast, which needs the wider viewport) */
   .reader { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 760px) {
   .reader-side + .reader-side { border-left: 0; border-top: 1px solid var(--line); }
 }
 
@@ -441,15 +451,6 @@ a.card-link:hover h3 { color: var(--gold); }
   background: color-mix(in srgb, var(--card) 96%, var(--bg-soft));
 }
 
-@media (max-width: 760px) {
-  .pair-row { grid-template-columns: 1fr; }
-  .pair-cell + .pair-cell {
-    border-left: 0;
-    border-top: 1px solid var(--line);
-    padding-top: 0.9rem;
-  }
-}
-
 .pair-cell .num {
   display: inline-flex;
   align-items: center;
@@ -477,6 +478,37 @@ a.card-link:hover h3 { color: var(--gold); }
   color: var(--gold);
   font-weight: 600;
   margin: 0.55rem 0 0.5rem;
+}
+
+/* --- phones: one numbered item per band, but Latin and the vernacular stay
+   side by side inside it as two narrow columns (desktop keeps two numbered
+   items abreast; the old phone rule that stacked the languages is gone) --- */
+
+@media (max-width: 760px) {
+  .pair-cell { padding: 0.85rem 0.72rem 1rem; }
+  .pair-cell + .pair-cell {
+    border-left: 1px solid var(--line);
+    border-top: 0;
+    padding-top: 0.85rem;
+  }
+  /* the number badge on the Latin side already names the item; the
+     vernacular side's copy of it is kept invisible (not removed) so both
+     columns' text still starts at the same height */
+  .pair-cell.side .num { visibility: hidden; }
+  .pair-cell .num {
+    min-width: 1.2rem;
+    height: 1.2rem;
+    font-size: 0.68rem;
+    margin-bottom: 0.3rem;
+  }
+  .pair-cell .lines {
+    font-size: 0.9rem;
+    line-height: 1.5;
+    hyphens: auto;
+    overflow-wrap: break-word;
+  }
+  .rubric { padding-left: 0.5rem; margin: 0.3rem 0 0.5rem; font-size: 0.8rem; }
+  .ordtitle { font-size: 0.72rem; letter-spacing: 0.1em; margin: 0.45rem 0 0.4rem; }
 }
 
 .rubric {
